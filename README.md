@@ -8,7 +8,11 @@ A static, searchable catalog of Layer's public platform surface:
 
 Data was collected on 2026-12-20 from the public Layer site and saved in `source-data/` so the site builds without network access. No Layer token is used.
 
-**Live site (Cloudflare Pages):** https://layer-catalog.pages.dev
+## Live sites
+
+- **Render:** https://layer-catalog-site.onrender.com
+- **Cloudflare Pages:** https://layer-catalog.pages.dev
+- **GitHub repository:** https://github.com/robloxgamee1231-ctrl/layer-catalog-site
 
 ## Run locally
 
@@ -36,7 +40,7 @@ layer-catalog-site/
 The site has no server-side runtime; `dist/` is the complete static output.
 
 - **Cloudflare Pages:** project `layer-catalog` at https://layer-catalog.pages.dev.
-- **Render:** static site built from this GitHub repository with build command `npm run build` and publish path `dist`.
+- **Render:** static site `layer-catalog-site`, built from the GitHub repository with build command `npm run build` and publish path `dist`.
 
 ## Notes
 
