@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A searchable catalog of every Layer model, REST API call and MCP tool.">
+  <meta name="theme-color" content="#07090d">
+  <title>Layer Catalog — Models, REST API &amp; MCP tools</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#models" aria-label="Layer Catalog home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M9 6v20h15" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="23" cy="10" r="2.7" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-text">Layer <strong>Catalog</strong></span>
+      </a>
+
+      <nav class="tabs" role="tablist" aria-label="Catalog sections">
+        <button class="tab active" id="tab-models" role="tab" aria-selected="true" aria-controls="view-models" data-view="models">
+          Models <span class="tab-count" data-count="models">448</span>
+        </button>
+        <button class="tab" id="tab-api" role="tab" aria-selected="false" aria-controls="view-api" data-view="api">
+          REST API <span class="tab-count" data-count="endpoints">233</span>
+        </button>
+        <button class="tab" id="tab-mcp" role="tab" aria-selected="false" aria-controls="view-mcp" data-view="mcp">
+          MCP Tools <span class="tab-count" data-count="mcpTools">106</span>
+        </button>
+      </nav>
+
+      <a class="header-link" href="https://layer.ai" target="_blank" rel="noopener noreferrer">layer.ai <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow"><span class="pulse" aria-hidden="true"></span> Layer platform reference <span class="sep">·</span> collected 2026-12-20</div>
+        <h1>Every model.<br><span class="grad">Every API call.</span></h1>
+        <p class="lede">A complete, searchable catalog of Layer's generative models, REST API operations and MCP tools. Find the right model, copy a call, and start building.</p>
+
+        <div class="search-shell">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="search" type="search" placeholder="Search models, API calls and MCP tools…" autocomplete="off" spellcheck="false" aria-label="Search the catalog">
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>Clear</button>
+        </div>
+
+        <div class="stats" aria-label="Catalog summary">
+          <button class="stat" type="button" data-goto="models">
+            <span class="stat-icon si-models" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <span class="stat-body"><span class="stat-num" data-count="models">448</span><span class="stat-label">Models</span><span class="stat-sub">image · video · 3D · audio</span></span>
+          </button>
+          <button class="stat" type="button" data-goto="api">
+            <span class="stat-icon si-api" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M8 7 3.5 12 8 17M16 7l4.5 5-4.5 5M13.5 4l-3 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="stat-body"><span class="stat-num" data-count="endpoints">233</span><span class="stat-label">REST API calls</span><span class="stat-sub">166 paths · 24 tags</span></span>
+          </button>
+          <button class="stat" type="button" data-goto="mcp">
+            <span class="stat-icon si-mcp" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.6 2.6M15.4 15.4 18 18M18 6l-2.6 2.6M8.6 15.4 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <span class="stat-body"><span class="stat-num" data-count="mcpTools">106</span><span class="stat-label">MCP tools</span><span class="stat-sub">creative · management</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODELS -->
+    <section id="view-models" class="view" role="tabpanel" aria-labelledby="tab-models">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Model catalog</p>
+          <h2>Find a model</h2>
+          <p class="section-sub">Every model in the public Layer catalog. Filter by modality or search by name, slug or description.</p>
+        </div>
+        <div class="head-controls">
+          <label class="sort-label" for="model-sort">Sort</label>
+          <select id="model-sort" class="select">
+            <option value="catalog">Catalog order</option>
+            <option value="name">Name A–Z</option>
+            <option value="name-desc">Name Z–A</option>
+            <option value="modality">Modality</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div id="modality-filters" class="chips" role="group" aria-label="Filter models by modality"></div>
+        <p id="models-count" class="result-count" aria-live="polite"></p>
+      </div>
+
+      <div id="models-grid" class="model-grid"></div>
+      <div class="more-wrap">
+        <button id="models-more" class="more-btn" type="button" hidden></button>
+      </div>
+    </section>
+
+    <!-- REST API -->
+    <section id="view-api" class="view" role="tabpanel" aria-labelledby="tab-api" hidden>
+      <div class="section-head">
+        <div>
+          <p class="kicker">REST API reference</p>
+          <h2>All API calls</h2>
+          <p class="section-sub">Every operation from the Layer OpenAPI schema, including parameters, request body fields, responses and auth.</p>
+        </div>
+        <div class="base-url-box">
+          <span class="base-url-label">Base URL</span>
+          <code id="base-url" class="base-url">https://api.app.layer.ai/api</code>
+          <button id="copy-base" class="icon-btn" type="button" aria-label="Copy base URL" title="Copy base URL">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" stroke="currentColor" stroke-width="1.8"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="api-layout">
+        <aside class="tag-sidebar" aria-label="API tags">
+          <p class="sidebar-title">Tags</p>
+          <div id="api-tags" class="tag-list"></div>
+        </aside>
+        <div class="api-main">
+          <div class="api-toolbar">
+            <div id="method-filters" class="chips method-chips" role="group" aria-label="Filter API calls by method"></div>
+            <p id="api-count" class="result-count" aria-live="polite"></p>
+          </div>
+          <div id="endpoints-list" class="endpoint-list"></div>
+          <div class="more-wrap">
+            <button id="api-more" class="more-btn" type="button" hidden></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MCP -->
+    <section id="view-mcp" class="view" role="tabpanel" aria-labelledby="tab-mcp" hidden>
+      <div class="section-head">
+        <div>
+          <p class="kicker">Model Context Protocol</p>
+          <h2>MCP tools</h2>
+          <p class="section-sub">Tools exposed by Layer's creative and management MCP servers. Open a tool to read its full description.</p>
+        </div>
+        <div class="mcp-server-box">
+          <span class="server-dot creative" aria-hidden="true"></span><code>mcp.app.layer.ai/mcp</code>
+          <span class="server-dot management" aria-hidden="true"></span><code>/mcp-management</code>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div id="mcp-filters" class="chips" role="group" aria-label="Filter MCP tools by server"></div>
+        <p id="mcp-count" class="result-count" aria-live="polite"></p>
+      </div>
+
+      <div id="mcp-grid" class="mcp-grid"></div>
+      <div class="more-wrap">
+        <button id="mcp-more" class="more-btn" type="button" hidden></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <span class="brand-text">Layer <strong>Catalog</strong></span>
+        <p>A local copy of Layer's public model catalog, OpenAPI schema and MCP tool list. Data collected 2026-12-20.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://layer.ai/models" target="_blank" rel="noopener noreferrer">Models ↗</a>
+        <a href="https://layer.ai/docs" target="_blank" rel="noopener noreferrer">Docs ↗</a>
+        <a href="https://layer.ai/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI ↗</a>
+        <a href="https://help.layer.ai" target="_blank" rel="noopener noreferrer">Help ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="detail-dialog" class="drawer-dialog" aria-labelledby="dialog-title">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <span id="dialog-kicker" class="kicker"></span>
+        <button id="dialog-close" class="icon-btn close-btn" type="button" aria-label="Close details">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div id="dialog-body" class="drawer-body"></div>
+    </div>
+  </dialog>
+
+  <div id="loading-state" class="loading" role="status">Loading catalog…</div>
+  <noscript><div class="noscript">This catalog needs JavaScript to filter and display the data files.</div></noscript>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

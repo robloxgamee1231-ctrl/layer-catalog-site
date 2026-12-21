@@ -1,0 +1,62 @@
+{
+ "title": "Layer Catalog",
+ "baseUrl": "https://api.app.layer.ai/api",
+ "apiTitle": "Layer REST API",
+ "apiVersion": "1.0.0",
+ "collected": "2026-12-20",
+ "counts": {
+  "models": 448,
+  "endpoints": 233,
+  "mcpTools": 106,
+  "paths": 166,
+  "mcpServers": 2
+ },
+ "modalities": {
+  "image": 152,
+  "video": 191,
+  "3d": 54,
+  "audio": 51
+ },
+ "methods": {
+  "GET": 103,
+  "POST": 71,
+  "PATCH": 19,
+  "DELETE": 27,
+  "PUT": 13
+ },
+ "tags": {
+  "AI Policies": 36,
+  "Storage": 24,
+  "Members": 18,
+  "Groups": 18,
+  "Channel Exports": 16,
+  "Projects": 14,
+  "Training": 14,
+  "Scoring": 14,
+  "Products": 10,
+  "Inferences": 9,
+  "Workflows": 8,
+  "Files": 8,
+  "Workspaces": 6,
+  "Sessions": 6,
+  "Webhooks": 6,
+  "Base Models": 5,
+  "Inference Tools": 4,
+  "ORC States": 4,
+  "Authentication": 3,
+  "Models": 2,
+  "Reference Sets": 2,
+  "Trends": 2,
+  "Teammates": 2,
+  "General": 2
+ },
+ "mcpServers": {
+  "creative": 75,
+  "management": 31
+ },
+ "sources": [
+  "https://layer.ai/models",
+  "https://layer.ai/openapi.json",
+  "https://mcp.app.layer.ai"
+ ]
+}

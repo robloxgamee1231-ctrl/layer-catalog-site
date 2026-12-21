@@ -1,0 +1,3586 @@
+[
+ {
+  "modality": "image",
+  "name": "GPT Image 2.6 Sunburst",
+  "slug": "openai-gpt-image-2-6-sunburst",
+  "aka": "",
+  "desc": "OpenAI's premium GPT Image 2.6 variant: markup-guided edits with extra precision, five quality levels from low to max, and 1024px to 4K output.",
+  "url": "https://layer.ai/models/openai-gpt-image-2-6-sunburst"
+ },
+ {
+  "modality": "image",
+  "name": "GPT Image 2.6 Flare",
+  "slug": "openai-gpt-image-2-6-flare",
+  "aka": "",
+  "desc": "OpenAI's fast GPT Image 2.6 variant: markup-guided edits, five quality levels from low to max, and 1024px to 4K output.",
+  "url": "https://layer.ai/models/openai-gpt-image-2-6-flare"
+ },
+ {
+  "modality": "image",
+  "name": "GPT Image 2.5 Sunburst",
+  "slug": "openai-gpt-image-2-5-sunburst",
+  "aka": "",
+  "desc": "OpenAI's premium GPT Image 2.5 variant: extra precision across edits and 1024px to 4K output, trading longer generation times for tighter control.",
+  "url": "https://layer.ai/models/openai-gpt-image-2-5-sunburst"
+ },
+ {
+  "modality": "image",
+  "name": "MAI Image 2.7",
+  "slug": "microsoft-mai-image-2-7",
+  "aka": "",
+  "desc": "Microsoft's photorealistic image model with legible typography, native editing and transparent backgrounds.",
+  "url": "https://layer.ai/models/microsoft-mai-image-2-7"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3",
+  "slug": "google-nano-banana-3",
+  "aka": "Gemini Nano Banana 3",
+  "desc": "Google's Nano Banana 3 image model for text-to-image and prompt-guided edits.",
+  "url": "https://layer.ai/models/google-nano-banana-3"
+ },
+ {
+  "modality": "image",
+  "name": "GPT Image 2.5 Flare",
+  "slug": "openai-gpt-image-2-5-flare",
+  "aka": "",
+  "desc": "OpenAI's default GPT Image 2.5 variant: fast, high-quality generation with natural lighting, richer textures, and precise edits up to 4K.",
+  "url": "https://layer.ai/models/openai-gpt-image-2-5-flare"
+ },
+ {
+  "modality": "image",
+  "name": "GPT Image 2",
+  "slug": "openai-gpt-image-2",
+  "aka": "",
+  "desc": "OpenAI image model with strong text rendering, UI generation, and photorealism. Native output up to 4K with three quality tiers.",
+  "url": "https://layer.ai/models/openai-gpt-image-2"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.3.1 Image Fast",
+  "slug": "bfl-flux-3-1-image-fast",
+  "aka": "",
+  "desc": "The fast mode of Black Forest Labs' FLUX.3.1 image model: 1K to 4K generation and multi-reference editing at a lower price.",
+  "url": "https://layer.ai/models/bfl-flux-3-1-image-fast"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.3.1 Image",
+  "slug": "bfl-flux-3-1-image",
+  "aka": "",
+  "desc": "Black Forest Labs' FLUX.3.1 image model for 1K to 4K generation, sharper text, and multi-reference editing.",
+  "url": "https://layer.ai/models/bfl-flux-3-1-image"
+ },
+ {
+  "modality": "image",
+  "name": "Kling v4 Long Image",
+  "slug": "kling-v4-long-image",
+  "aka": "",
+  "desc": "Kling's v4 long image model. Designs a full-length webpage, or a product detail page from 1-3 product photos, as one tall image.",
+  "url": "https://layer.ai/models/kling-v4-long-image"
+ },
+ {
+  "modality": "image",
+  "name": "Kling v4 Image",
+  "slug": "kling-v4-image",
+  "aka": "",
+  "desc": "Kling's v4 image model. Generates and edits images at 2K or 4K from a prompt and up to 10 reference images.",
+  "url": "https://layer.ai/models/kling-v4-image"
+ },
+ {
+  "modality": "image",
+  "name": "MAI Image 2.7 Flash",
+  "slug": "microsoft-mai-image-2-7-flash",
+  "aka": "",
+  "desc": "The fast, low-cost tier of Microsoft's MAI Image 2.7, with native editing and transparent backgrounds.",
+  "url": "https://layer.ai/models/microsoft-mai-image-2-7-flash"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 2.1",
+  "slug": "google-nano-banana-2-1",
+  "aka": "Gemini Nano Banana 2.1",
+  "desc": "Google's Nano Banana 2.1 image model for text-to-image and prompt-guided edits.",
+  "url": "https://layer.ai/models/google-nano-banana-2-1"
+ },
+ {
+  "modality": "image",
+  "name": "Grok Imagine Image 2.0",
+  "slug": "xai-grok-imagine-image-2.0",
+  "aka": "",
+  "desc": "xAI's Grok Imagine Image 2.0 model for high-quality text-to-image generation and editing.",
+  "url": "https://layer.ai/models/xai-grok-imagine-image-2.0"
+ },
+ {
+  "modality": "image",
+  "name": "Krea 3",
+  "slug": "krea-krea-3",
+  "aka": "",
+  "desc": "Krea 3 text-to-image and multi-reference editing at 1K or 2K.",
+  "url": "https://layer.ai/models/krea-krea-3"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 5.5",
+  "slug": "bytedance-seedream-5-5",
+  "aka": "",
+  "desc": "ByteDance's Seedream 5.5: image generation and editing with native transparent backgrounds.",
+  "url": "https://layer.ai/models/bytedance-seedream-5-5"
+ },
+ {
+  "modality": "image",
+  "name": "Gemini 3.1 Flash Image",
+  "slug": "google-gemini-3-1-flash-image",
+  "aka": "Nano Banana 2, Gemini 3.1 Image",
+  "desc": "Google's fast, high-quality image generation model with multimodal reasoning.",
+  "url": "https://layer.ai/models/google-gemini-3-1-flash-image"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 5.0 Pro",
+  "slug": "bytedance-seedream-5-pro",
+  "aka": "",
+  "desc": "Pro-tier reasoning-first image generation from ByteDance, with built-in online search.",
+  "url": "https://layer.ai/models/bytedance-seedream-5-pro"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 5.0 Pro US",
+  "slug": "bytedance-seedream-5-pro-us",
+  "aka": "",
+  "desc": "US-hosted Seedream 5.0 Pro: reasoning-first image generation and layer-style editing.",
+  "url": "https://layer.ai/models/bytedance-seedream-5-pro-us"
+ },
+ {
+  "modality": "image",
+  "name": "Muse Image 1.0",
+  "slug": "meta-muse-image",
+  "aka": "",
+  "desc": "Meta's Muse Image model with faithful instruction-following and precise multi-reference editing.",
+  "url": "https://layer.ai/models/meta-muse-image"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.3 Image",
+  "slug": "bfl-flux-3-image",
+  "aka": "",
+  "desc": "Black Forest Labs' FLUX.3 image model for native 1K to 4K generation and multi-reference editing.",
+  "url": "https://layer.ai/models/bfl-flux-3-image"
+ },
+ {
+  "modality": "image",
+  "name": "Gemini 3 Pro Image",
+  "slug": "google-gemini-3-pro-image",
+  "aka": "Nano Banana Pro",
+  "desc": "Google's Gemini 3 Pro image generation and editing model.",
+  "url": "https://layer.ai/models/google-gemini-3-pro-image"
+ },
+ {
+  "modality": "image",
+  "name": "Gemini 3.1 Flash-Lite Image",
+  "slug": "google-gemini-3-1-flash-lite-image",
+  "aka": "Nano Banana Lite, Nano Banana 2 Lite",
+  "desc": "The fastest, most cost-efficient model in Google's Gemini 3.1 Flash image family.",
+  "url": "https://layer.ai/models/google-gemini-3-1-flash-lite-image"
+ },
+ {
+  "modality": "image",
+  "name": "Fibo 2.0",
+  "slug": "bria-fibo-2",
+  "aka": "",
+  "desc": "Bria's Fibo 2.0 text-to-image and instruction editing, trained on fully licensed data.",
+  "url": "https://layer.ai/models/bria-fibo-2"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen Image 2.1",
+  "slug": "qwen-qwen-image-2-1",
+  "aka": "",
+  "desc": "Qwen Image 2.1 text-to-image and editing with configurable size, guidance, and seed.",
+  "url": "https://layer.ai/models/qwen-qwen-image-2-1"
+ },
+ {
+  "modality": "image",
+  "name": "Luma UNI-1 Max",
+  "slug": "lumalabs-uni-1-max",
+  "aka": "",
+  "desc": "The highest-fidelity tier of Luma UNI-1, for hero-quality stills and premium edits.",
+  "url": "https://layer.ai/models/lumalabs-uni-1-max"
+ },
+ {
+  "modality": "image",
+  "name": "Grok Imagine Image",
+  "slug": "xai-grok-imagine-image",
+  "aka": "",
+  "desc": "xAI's image generation model capable of creating high-quality images from text prompts.",
+  "url": "https://layer.ai/models/xai-grok-imagine-image"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.3 Klein",
+  "slug": "bfl-flux-3-klein",
+  "aka": "",
+  "desc": "Black Forest Labs' distilled FLUX.3 Klein model for fast 1K to 4K generation and multi-reference editing.",
+  "url": "https://layer.ai/models/bfl-flux-3-klein"
+ },
+ {
+  "modality": "image",
+  "name": "Ideogram V4.5",
+  "slug": "ideogram-v4.5",
+  "aka": "",
+  "desc": "Ideogram's text-to-image and editing model with accurate typography and three quality tiers.",
+  "url": "https://layer.ai/models/ideogram-v4.5"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 5.0 Lite",
+  "slug": "bytedance-seedream-5-lite",
+  "aka": "",
+  "desc": "Fast, high-quality image generation from ByteDance, optimized for creative advertising.",
+  "url": "https://layer.ai/models/bytedance-seedream-5-lite"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen Image 2 Pro",
+  "slug": "qwen-qwen-image-2-pro",
+  "aka": "",
+  "desc": "Qwen Image 2 Pro tier with higher quality text-to-image generation and enhanced detail.",
+  "url": "https://layer.ai/models/qwen-qwen-image-2-pro"
+ },
+ {
+  "modality": "image",
+  "name": "Wan 2.7 Pro",
+  "slug": "alibaba-wan-2-7-pro",
+  "aka": "",
+  "desc": "Alibaba WAN 2.7 Pro image model for high-quality text-to-image generation and multi-image editing.",
+  "url": "https://layer.ai/models/alibaba-wan-2-7-pro"
+ },
+ {
+  "modality": "image",
+  "name": "Luma UNI-1",
+  "slug": "lumalabs-uni-1",
+  "aka": "",
+  "desc": "Luma's unified image model for high-fidelity generation and prompt-based editing.",
+  "url": "https://layer.ai/models/lumalabs-uni-1"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 4.5",
+  "slug": "bytedance-seedream-4-5",
+  "aka": "",
+  "desc": "A new-generation image creation model from ByteDance, for both generation and editing.",
+  "url": "https://layer.ai/models/bytedance-seedream-4-5"
+ },
+ {
+  "modality": "image",
+  "name": "Krea 2 Large",
+  "slug": "krea-krea-2-large",
+  "aka": "",
+  "desc": "Krea's Large text-to-image model for high-fidelity generations with distinctive aesthetic range.",
+  "url": "https://layer.ai/models/krea-krea-2-large"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [flex]",
+  "slug": "bfl-flux-2-flex",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-flex"
+ },
+ {
+  "modality": "image",
+  "name": "Ideogram V4",
+  "slug": "ideogram-v4",
+  "aka": "",
+  "desc": "Ideogram text-to-image model with crisp visuals, accurate text, and image-to-image support.",
+  "url": "https://layer.ai/models/ideogram-v4"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [max]",
+  "slug": "bfl-flux-2-max",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-max"
+ },
+ {
+  "modality": "image",
+  "name": "Krea 2 Turbo",
+  "slug": "krea-krea-2-turbo",
+  "aka": "",
+  "desc": "Speed-optimized open-source version of Krea 2 — high-fidelity images in seconds, with the full Krea aesthetic range.",
+  "url": "https://layer.ai/models/krea-krea-2-turbo"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [dev]",
+  "slug": "bfl-flux-2-dev",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-dev"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [dev] Edit",
+  "slug": "bfl-flux-2-dev-edit",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-dev-edit"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [klein] 9B",
+  "slug": "bfl-flux-2-klein-9b",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-klein-9b"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [klein] 9B Edit",
+  "slug": "bfl-flux-2-klein-9b-edit",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-klein-9b-edit"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [pro]",
+  "slug": "bfl-flux-2-pro",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-pro"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen Image 2",
+  "slug": "qwen-qwen-image-2",
+  "aka": "",
+  "desc": "Qwen Image 2 standard text-to-image model with strong prompt adherence and diverse style support.",
+  "url": "https://layer.ai/models/qwen-qwen-image-2"
+ },
+ {
+  "modality": "image",
+  "name": "Gemini 2.5 Flash Image",
+  "slug": "google-gemini-2-5-flash-image",
+  "aka": "Nano Banana",
+  "desc": "Google's image generation and editing model capable of multimodal reasoning.",
+  "url": "https://layer.ai/models/google-gemini-2-5-flash-image"
+ },
+ {
+  "modality": "image",
+  "name": "P-Image",
+  "slug": "pruna-p-image",
+  "aka": "",
+  "desc": "Pruna's sub-second text-to-image and multi-image editing model built for production volume.",
+  "url": "https://layer.ai/models/pruna-p-image"
+ },
+ {
+  "modality": "image",
+  "name": "HiDream O1 Image 1.0",
+  "slug": "hidream-hidream-o1-image",
+  "aka": "",
+  "desc": "HiDream's full O1 Image model — create, edit, and personalize images up to 2K in one native model.",
+  "url": "https://layer.ai/models/hidream-hidream-o1-image"
+ },
+ {
+  "modality": "image",
+  "name": "Z-Image Turbo",
+  "slug": "qwen-z-image-turbo",
+  "aka": "",
+  "desc": "Ultra-fast 6B parameter image model from Tongyi-MAI, optimized for near real-time generation.",
+  "url": "https://layer.ai/models/qwen-z-image-turbo"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [klein] 4B",
+  "slug": "bfl-flux-2-klein-4b",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-klein-4b"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.2 [klein] 4B Edit",
+  "slug": "bfl-flux-2-klein-4b-edit",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/bfl-flux-2-klein-4b-edit"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen-Image",
+  "slug": "qwen-qwen-image",
+  "aka": "",
+  "desc": "Open-source T2I model. Excels at high-res images from complex text, notable for clear, stylized text.",
+  "url": "https://layer.ai/models/qwen-qwen-image"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.1 [dev]",
+  "slug": "bfl-flux-1-dev",
+  "aka": "",
+  "desc": "Powerful, open-weight 12B image model. Excels in image quality, prompt adherence, and commercial use.",
+  "url": "https://layer.ai/models/bfl-flux-1-dev"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.1 [schnell]",
+  "slug": "bfl-flux-1-schnell",
+  "aka": "",
+  "desc": "Ultra-fast, open-source model. Generates high-quality images in 1-4 steps for rapid prototyping.",
+  "url": "https://layer.ai/models/bfl-flux-1-schnell"
+ },
+ {
+  "modality": "image",
+  "name": "SeedVR2 Image Upscaler",
+  "slug": "bytedance-seedvr-upscale-image",
+  "aka": "",
+  "desc": "ByteDance's SeedVR2 model for high-quality image upscaling.",
+  "url": "https://layer.ai/models/bytedance-seedvr-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen-Image 2512",
+  "slug": "qwen-qwen-image-2512",
+  "aka": "",
+  "desc": "Qwen text-to-image model with enhanced quality, detail, and prompt adherence.",
+  "url": "https://layer.ai/models/qwen-qwen-image-2512"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Enhance",
+  "slug": "topaz-enhance",
+  "aka": "",
+  "desc": "Enhance image quality with advanced upscaling.",
+  "url": "https://layer.ai/models/topaz-enhance"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen-Image Edit 2511",
+  "slug": "qwen-qwen-image-edit-2511",
+  "aka": "",
+  "desc": "Qwen image editing model. Supports prompt-guided transformations with enhanced quality.",
+  "url": "https://layer.ai/models/qwen-qwen-image-edit-2511"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 4.0",
+  "slug": "bytedance-seedream-4-0",
+  "aka": "",
+  "desc": "Unified architecture for image generation and editing. Allows fluid movement from concept to refinement.",
+  "url": "https://layer.ai/models/bytedance-seedream-4-0"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.1 Kontext [max]",
+  "slug": "bfl-flux-1-kontext-max",
+  "aka": "",
+  "desc": "Premium model for max editing performance, superior typography, and visual narrative consistency.",
+  "url": "https://layer.ai/models/bfl-flux-1-kontext-max"
+ },
+ {
+  "modality": "image",
+  "name": "Ideogram Remove Background",
+  "slug": "ideogram-remove-background",
+  "aka": "",
+  "desc": "Fast, clean background removal from Ideogram.",
+  "url": "https://layer.ai/models/ideogram-remove-background"
+ },
+ {
+  "modality": "image",
+  "name": "Clarity Creative Upscaler",
+  "slug": "clarity-creative",
+  "aka": "",
+  "desc": "Upscale images with high fidelity or creativity.",
+  "url": "https://layer.ai/models/clarity-creative"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V3",
+  "slug": "recraft-v3",
+  "aka": "",
+  "desc": "Versatile image model for graphic design. Generates legible, stylized text and scalable vector art (SVG).",
+  "url": "https://layer.ai/models/recraft-v3"
+ },
+ {
+  "modality": "image",
+  "name": "ESRGAN Upscaler",
+  "slug": "esrgan-upscaler",
+  "aka": "",
+  "desc": "Very fast upscaling with good quality.",
+  "url": "https://layer.ai/models/esrgan-upscaler"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.3 Klein Base Edit",
+  "slug": "bfl-flux-3-klein-base-edit",
+  "aka": "",
+  "desc": "Black Forest Labs' FLUX.3 Klein Base editor for multi-reference edits at 1K to 4K.",
+  "url": "https://layer.ai/models/bfl-flux-3-klein-base-edit"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.1 SRPO [dev]",
+  "slug": "bfl-flux-1-dev-srpo",
+  "aka": "",
+  "desc": "12B flow transformer fine-tuned with SRPO for exceptional photorealism and polished composition.",
+  "url": "https://layer.ai/models/bfl-flux-1-dev-srpo"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.1 Krea [dev]",
+  "slug": "bfl-flux-1-dev-krea",
+  "aka": "",
+  "desc": "Open-weight model co-developed with Krea AI. Excels in photorealism and aesthetics.",
+  "url": "https://layer.ai/models/bfl-flux-1-dev-krea"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft Crisp Upscale",
+  "slug": "recraft-upscale-crisp",
+  "aka": "",
+  "desc": "Boost resolution while refining small details and faces.",
+  "url": "https://layer.ai/models/recraft-upscale-crisp"
+ },
+ {
+  "modality": "image",
+  "name": "Pixelcut Background Removal",
+  "slug": "pixelcut-background-removal",
+  "aka": "",
+  "desc": "High-quality image background removal from Pixelcut.",
+  "url": "https://layer.ai/models/pixelcut-background-removal"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft Creative Upscale",
+  "slug": "recraft-upscale-creative",
+  "aka": "",
+  "desc": "Upscale for a sharper, cleaner, higher-resolution result.",
+  "url": "https://layer.ai/models/recraft-upscale-creative"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Generative Enhance",
+  "slug": "topaz-enhance-generative",
+  "aka": "",
+  "desc": "Topaz Generative Enhance for enhanced details.",
+  "url": "https://layer.ai/models/topaz-enhance-generative"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft Remove Background",
+  "slug": "recraft-remove-background",
+  "aka": "",
+  "desc": "Clean, lossless background removal from Recraft.",
+  "url": "https://layer.ai/models/recraft-remove-background"
+ },
+ {
+  "modality": "image",
+  "name": "Unlimited SVG 1.0",
+  "slug": "baidu-unlimited-svg",
+  "aka": "",
+  "desc": "Redraw a raster image as structured, editable SVG with Baidu's Unlimited SVG.",
+  "url": "https://layer.ai/models/baidu-unlimited-svg"
+ },
+ {
+  "modality": "image",
+  "name": "Kandinsky Image SR 2.0",
+  "slug": "kandinsky-image-sr-v2",
+  "aka": "",
+  "desc": "Kandinsky's image super-resolution model, restoring at 1x or upscaling 2x or 4x.",
+  "url": "https://layer.ai/models/kandinsky-image-sr-v2"
+ },
+ {
+  "modality": "image",
+  "name": "Atlas Image",
+  "slug": "worldlabs-atlas-image",
+  "aka": "",
+  "desc": "World Labs' Atlas text-to-image, tuned for wide, navigable environment shots.",
+  "url": "https://layer.ai/models/worldlabs-atlas-image"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 PBR",
+  "slug": "google-nano-banana-3-pbr",
+  "aka": "",
+  "desc": "Read a surface's base color, normal, roughness, metalness and height maps with Google's Nano Banana 3, packed for any game engine.",
+  "url": "https://layer.ai/models/google-nano-banana-3-pbr"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 Upsample",
+  "slug": "google-nano-banana-3-upsample",
+  "aka": "",
+  "desc": "Upscale images to 2K, 4K or 8K with Google's Nano Banana 3.",
+  "url": "https://layer.ai/models/google-nano-banana-3-upsample"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 Instances",
+  "slug": "google-nano-banana-3-instances",
+  "aka": "",
+  "desc": "An instance segmentation map of an image from Google's Nano Banana 3.",
+  "url": "https://layer.ai/models/google-nano-banana-3-instances"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 Normals",
+  "slug": "google-nano-banana-3-normals",
+  "aka": "",
+  "desc": "A surface normal map of an image from Google's Nano Banana 3.",
+  "url": "https://layer.ai/models/google-nano-banana-3-normals"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 Depth",
+  "slug": "google-nano-banana-3-depth",
+  "aka": "",
+  "desc": "A metric depth map of an image from Google's Nano Banana 3.",
+  "url": "https://layer.ai/models/google-nano-banana-3-depth"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 Segment",
+  "slug": "google-nano-banana-3-segment",
+  "aka": "",
+  "desc": "Cut objects out of an image with Google's Nano Banana 3.",
+  "url": "https://layer.ai/models/google-nano-banana-3-segment"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 Layers",
+  "slug": "google-nano-banana-3-layers",
+  "aka": "",
+  "desc": "Split an image into 3 to 6 editable layers with Google's Nano Banana 3.",
+  "url": "https://layer.ai/models/google-nano-banana-3-layers"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 SVG",
+  "slug": "google-nano-banana-3-svg",
+  "aka": "",
+  "desc": "Google's Nano Banana 3 draws layered SVG vector art from a prompt.",
+  "url": "https://layer.ai/models/google-nano-banana-3-svg"
+ },
+ {
+  "modality": "image",
+  "name": "Nano Banana 3 Video to Image",
+  "slug": "google-nano-banana-3-video-to-image",
+  "aka": "",
+  "desc": "Make an image from a video with Google's Nano Banana 3.",
+  "url": "https://layer.ai/models/google-nano-banana-3-video-to-image"
+ },
+ {
+  "modality": "image",
+  "name": "Bria Upscale Exact 1.0",
+  "slug": "bria-upscale-exact",
+  "aka": "",
+  "desc": "Bria's faithful upscaler, enlarging an image up to 4x without redrawing it.",
+  "url": "https://layer.ai/models/bria-upscale-exact"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 5.5 Layerize",
+  "slug": "bytedance-seedream-5-5-layerize",
+  "aka": "",
+  "desc": "Split a finished image into up to 99 labeled, editable layers with Seedream 5.5 Layerize.",
+  "url": "https://layer.ai/models/bytedance-seedream-5-5-layerize"
+ },
+ {
+  "modality": "image",
+  "name": "Ideogram Vectorize 1.0",
+  "slug": "ideogram-vectorize",
+  "aka": "",
+  "desc": "Convert a raster image to a scalable SVG with Ideogram.",
+  "url": "https://layer.ai/models/ideogram-vectorize"
+ },
+ {
+  "modality": "image",
+  "name": "Ideogram Vector 1.0",
+  "slug": "ideogram-vector",
+  "aka": "",
+  "desc": "Ideogram's text-to-vector model. Generates scalable SVG artwork from a prompt, with optional reference images.",
+  "url": "https://layer.ai/models/ideogram-vector"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.3 Klein Base",
+  "slug": "bfl-flux-3-klein-base",
+  "aka": "",
+  "desc": "Black Forest Labs' FLUX.3 Klein Base for native 1K to 4K text-to-image.",
+  "url": "https://layer.ai/models/bfl-flux-3-klein-base"
+ },
+ {
+  "modality": "image",
+  "name": "Text Removal 1.0",
+  "slug": "image-editing-text-removal",
+  "aka": "",
+  "desc": "Remove all the text from an image.",
+  "url": "https://layer.ai/models/image-editing-text-removal"
+ },
+ {
+  "modality": "image",
+  "name": "Bria FIBO Edit Rewrite Text 1.0",
+  "slug": "bria-fibo-edit-rewrite-text",
+  "aka": "",
+  "desc": "Rewrite the text in an image, keeping its typography.",
+  "url": "https://layer.ai/models/bria-fibo-edit-rewrite-text"
+ },
+ {
+  "modality": "image",
+  "name": "Bria Eraser 1.0",
+  "slug": "bria-erase-image",
+  "aka": "",
+  "desc": "Bria's eraser for painted areas, trained on licensed data.",
+  "url": "https://layer.ai/models/bria-erase-image"
+ },
+ {
+  "modality": "image",
+  "name": "Object Removal",
+  "slug": "fal-object-removal-erase-image",
+  "aka": "",
+  "desc": "Low-cost object removal by name or by painted area.",
+  "url": "https://layer.ai/models/fal-object-removal-erase-image"
+ },
+ {
+  "modality": "image",
+  "name": "Ideogram Object Removal 3.0",
+  "slug": "ideogram-erase-image",
+  "aka": "",
+  "desc": "Ideogram's prompt-free eraser for painted areas.",
+  "url": "https://layer.ai/models/ideogram-erase-image"
+ },
+ {
+  "modality": "image",
+  "name": "Finegrain Eraser",
+  "slug": "finegrain-erase-image",
+  "aka": "",
+  "desc": "Remove objects along with their shadows, reflections and lighting.",
+  "url": "https://layer.ai/models/finegrain-erase-image"
+ },
+ {
+  "modality": "image",
+  "name": "Expression Edit 1.0",
+  "slug": "image-editing-expression-change",
+  "aka": "",
+  "desc": "Change a face's expression to the one you describe.",
+  "url": "https://layer.ai/models/image-editing-expression-change"
+ },
+ {
+  "modality": "image",
+  "name": "Expression Change 2.0",
+  "slug": "image-apps-v2-expression-change",
+  "aka": "",
+  "desc": "Give a face one of twenty named expressions.",
+  "url": "https://layer.ai/models/image-apps-v2-expression-change"
+ },
+ {
+  "modality": "image",
+  "name": "Bria FIBO Edit Colorize 1.0",
+  "slug": "bria-fibo-edit-colorize-image",
+  "aka": "",
+  "desc": "Bria's one-shot colorization, trained on licensed data.",
+  "url": "https://layer.ai/models/bria-fibo-edit-colorize-image"
+ },
+ {
+  "modality": "image",
+  "name": "Ideogram Layerize Text 3.0",
+  "slug": "ideogram-v3-layerize-text",
+  "aka": "",
+  "desc": "Split a flat graphic into a clean background and live text layers.",
+  "url": "https://layer.ai/models/ideogram-v3-layerize-text"
+ },
+ {
+  "modality": "image",
+  "name": "PATINA Tileable 1.0",
+  "slug": "fal-patina-tileable",
+  "aka": "",
+  "desc": "Tileable PBR materials from a prompt or a photo: texture plus base color, normal, roughness, metalness and height.",
+  "url": "https://layer.ai/models/fal-patina-tileable"
+ },
+ {
+  "modality": "image",
+  "name": "PATINA 1.0",
+  "slug": "fal-patina",
+  "aka": "",
+  "desc": "Read a texture's base color, normal, roughness, metalness and height maps, packed for any game engine.",
+  "url": "https://layer.ai/models/fal-patina"
+ },
+ {
+  "modality": "image",
+  "name": "P-Image Upscale",
+  "slug": "pruna-p-image-upscale",
+  "aka": "",
+  "desc": "Pruna's sub-second upscaler, scaling images up to 8x and 128 megapixels.",
+  "url": "https://layer.ai/models/pruna-p-image-upscale"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 5.0 Flash Layerize",
+  "slug": "bytedance-seedream-5-flash-layerize",
+  "aka": "",
+  "desc": "Split a finished image into editable layers, fast, with Seedream 5.0 Flash Layerize.",
+  "url": "https://layer.ai/models/bytedance-seedream-5-flash-layerize"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 5.0 Flash",
+  "slug": "bytedance-seedream-5-flash",
+  "aka": "",
+  "desc": "Fast, budget-friendly image generation and editing from ByteDance's Seedream 5.0 line.",
+  "url": "https://layer.ai/models/bytedance-seedream-5-flash"
+ },
+ {
+  "modality": "image",
+  "name": "Soul Cinema",
+  "slug": "higgsfield-soul-cinema",
+  "aka": "",
+  "desc": "Higgsfield's text-to-image model with a fixed cinematic, film-still look.",
+  "url": "https://layer.ai/models/higgsfield-soul-cinema"
+ },
+ {
+  "modality": "image",
+  "name": "Soul 2",
+  "slug": "higgsfield-soul-2",
+  "aka": "",
+  "desc": "Higgsfield's photographic text-to-image model for fashion, editorial and character imagery.",
+  "url": "https://layer.ai/models/higgsfield-soul-2"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V4 Pro Vector",
+  "slug": "recraft-v4-pro-vector",
+  "aka": "",
+  "desc": "Recraft's pro V4 text-to-vector tier, with higher fidelity than the standard vector tier.",
+  "url": "https://layer.ai/models/recraft-v4-pro-vector"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V4 Vector",
+  "slug": "recraft-v4-vector",
+  "aka": "",
+  "desc": "Recraft's V4 text-to-vector model. Generates scalable vector art (SVG) directly from a prompt.",
+  "url": "https://layer.ai/models/recraft-v4-vector"
+ },
+ {
+  "modality": "image",
+  "name": "Google Virtual Try-On 1.0",
+  "slug": "google-virtual-try-on",
+  "aka": "",
+  "desc": "Google Virtual Try-On: dress a person photo with a clothing product image.",
+  "url": "https://layer.ai/models/google-virtual-try-on"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Dust-Scratch V2",
+  "slug": "topaz-dust-scratch-v2-restore-image",
+  "aka": "",
+  "desc": "Topaz film clean-up for dust and scratches.",
+  "url": "https://layer.ai/models/topaz-dust-scratch-v2-restore-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Recover 3 Restore",
+  "slug": "topaz-recover-3-restore-image",
+  "aka": "",
+  "desc": "Topaz's generative restoration, rebuilding natural detail.",
+  "url": "https://layer.ai/models/topaz-recover-3-restore-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Denoise Max",
+  "slug": "topaz-denoise-max-denoise-image",
+  "aka": "",
+  "desc": "Topaz's generative denoiser, rebuilding detail as it cleans.",
+  "url": "https://layer.ai/models/topaz-denoise-max-denoise-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Denoise Extreme",
+  "slug": "topaz-extreme-denoise-image",
+  "aka": "",
+  "desc": "Topaz's most aggressive conventional denoiser.",
+  "url": "https://layer.ai/models/topaz-extreme-denoise-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Denoise Strong",
+  "slug": "topaz-strong-denoise-image",
+  "aka": "",
+  "desc": "Topaz denoising tuned for heavier noise.",
+  "url": "https://layer.ai/models/topaz-strong-denoise-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Denoise Normal",
+  "slug": "topaz-normal-denoise-image",
+  "aka": "",
+  "desc": "Topaz general-purpose denoising at the source resolution.",
+  "url": "https://layer.ai/models/topaz-normal-denoise-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Recover 3",
+  "slug": "topaz-recover-3-upscale-image",
+  "aka": "",
+  "desc": "Topaz's restorative upscaler, rebuilding natural detail in damaged images.",
+  "url": "https://layer.ai/models/topaz-recover-3-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Standard V2",
+  "slug": "topaz-standard-v2-upscale-image",
+  "aka": "",
+  "desc": "Topaz Gigapixel precision upscaling, faithful to the original image.",
+  "url": "https://layer.ai/models/topaz-standard-v2-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Recovery V2",
+  "slug": "topaz-recovery-v2-upscale-image",
+  "aka": "",
+  "desc": "Topaz's upscaler for extremely low-resolution sources.",
+  "url": "https://layer.ai/models/topaz-recovery-v2-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Transparency Upscale",
+  "slug": "topaz-transparent-upscale-image",
+  "aka": "",
+  "desc": "Topaz upscaling that preserves the alpha channel end to end.",
+  "url": "https://layer.ai/models/topaz-transparent-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Bloom Realism",
+  "slug": "topaz-bloom-realism-upscale-image",
+  "aka": "",
+  "desc": "Topaz's creative upscaler with its invented detail biased toward photorealism.",
+  "url": "https://layer.ai/models/topaz-bloom-realism-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Standard MAX",
+  "slug": "topaz-standard-max-upscale-image",
+  "aka": "",
+  "desc": "Topaz's precision-leaning generative upscaler.",
+  "url": "https://layer.ai/models/topaz-standard-max-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Wonder 3.5",
+  "slug": "topaz-wonder-3.5-upscale-image",
+  "aka": "",
+  "desc": "Topaz's generative image upscaler, rebuilding detail with fewer repeated patterns.",
+  "url": "https://layer.ai/models/topaz-wonder-3.5-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz High Fidelity V3",
+  "slug": "topaz-high-fidelity-v3-upscale-image",
+  "aka": "",
+  "desc": "Topaz's detail-preserving precision upscaler for professional photography.",
+  "url": "https://layer.ai/models/topaz-high-fidelity-v3-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Bloom 2",
+  "slug": "topaz-bloom-2-upscale-image",
+  "aka": "",
+  "desc": "Topaz's creative image upscaler, reinventing detail with an adjustable creativity dial.",
+  "url": "https://layer.ai/models/topaz-bloom-2-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Low Resolution V2",
+  "slug": "topaz-low-resolution-v2-upscale-image",
+  "aka": "",
+  "desc": "Topaz's precision upscaler tuned for small, compressed sources.",
+  "url": "https://layer.ai/models/topaz-low-resolution-v2-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Text Refine",
+  "slug": "topaz-text-refine-upscale-image",
+  "aka": "",
+  "desc": "Topaz's precision upscaler that keeps text and hard shapes crisp.",
+  "url": "https://layer.ai/models/topaz-text-refine-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz Redefine",
+  "slug": "topaz-redefine-upscale-image",
+  "aka": "",
+  "desc": "Topaz's prompt-guided generative upscaler.",
+  "url": "https://layer.ai/models/topaz-redefine-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "Topaz CGI",
+  "slug": "topaz-cgi-upscale-image",
+  "aka": "",
+  "desc": "Topaz's precision upscaler for rendered art and CG rather than photographs.",
+  "url": "https://layer.ai/models/topaz-cgi-upscale-image"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX Pro VTO",
+  "slug": "bfl-flux-pro-vto",
+  "aka": "",
+  "desc": "Virtual try-on from Black Forest Labs: dress a person photo with a garment reference.",
+  "url": "https://layer.ai/models/bfl-flux-pro-vto"
+ },
+ {
+  "modality": "image",
+  "name": "SAM 3.1 Image",
+  "slug": "sam-3-1-image",
+  "aka": "",
+  "desc": "Meta's SAM 3.1 for fast multi-object image segmentation.",
+  "url": "https://layer.ai/models/sam-3-1-image"
+ },
+ {
+  "modality": "image",
+  "name": "Seedream 5.0 Pro Layerize",
+  "slug": "bytedance-seedream-5-pro-layerize",
+  "aka": "",
+  "desc": "Split a finished image into independently editable layers with Seedream 5.0 Pro Layerize.",
+  "url": "https://layer.ai/models/bytedance-seedream-5-pro-layerize"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V4.1 Vector",
+  "slug": "recraft-v4-1-vector",
+  "aka": "",
+  "desc": "Recraft's V4.1 text-to-vector model. Generates scalable vector art (SVG) directly from a prompt.",
+  "url": "https://layer.ai/models/recraft-v4-1-vector"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V4.1 Pro Vector",
+  "slug": "recraft-v4-1-pro-vector",
+  "aka": "",
+  "desc": "Recraft's V4.1 Pro text-to-vector model. Generates scalable vector art (SVG) directly from a prompt.",
+  "url": "https://layer.ai/models/recraft-v4-1-pro-vector"
+ },
+ {
+  "modality": "image",
+  "name": "Image to SVG",
+  "slug": "fal-image-to-svg",
+  "aka": "",
+  "desc": "Convert raster images to clean, scalable SVG vector graphics with fine-grained control over detail.",
+  "url": "https://layer.ai/models/fal-image-to-svg"
+ },
+ {
+  "modality": "image",
+  "name": "HiDream O1 Image Dev",
+  "slug": "hidream-hidream-o1-image-dev",
+  "aka": "",
+  "desc": "HiDream's distilled O1 Image Dev model — create, edit, and personalize images up to 2K in one native model.",
+  "url": "https://layer.ai/models/hidream-hidream-o1-image-dev"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V4.1",
+  "slug": "recraft-v4-1",
+  "aka": "",
+  "desc": "Professional design model with extended prompt support (10,000 characters) and advanced style customization.",
+  "url": "https://layer.ai/models/recraft-v4-1"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V4.1 Pro",
+  "slug": "recraft-v4-1-pro",
+  "aka": "",
+  "desc": "Professional design model with extended prompt support (10,000 characters) and advanced style customization.",
+  "url": "https://layer.ai/models/recraft-v4-1-pro"
+ },
+ {
+  "modality": "image",
+  "name": "Kling Image O3",
+  "slug": "kling-image-o3",
+  "aka": "",
+  "desc": "Kling Omni 3 image model. High-quality images with text rendering capabilities up to 4K resolution.",
+  "url": "https://layer.ai/models/kling-image-o3"
+ },
+ {
+  "modality": "image",
+  "name": "Kling Image V3",
+  "slug": "kling-image-v3",
+  "aka": "",
+  "desc": "Kling V3 image model. High-quality images with negative prompts, supports up to 2K resolution.",
+  "url": "https://layer.ai/models/kling-image-v3"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V4",
+  "slug": "recraft-v4",
+  "aka": "",
+  "desc": "Professional design model with extended prompt support (10,000 characters) and advanced style customization.",
+  "url": "https://layer.ai/models/recraft-v4"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft V4 Pro",
+  "slug": "recraft-v4-pro",
+  "aka": "",
+  "desc": "Recraft's pro V4 tier, with higher fidelity and finer detail than the standard tier.",
+  "url": "https://layer.ai/models/recraft-v4-pro"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen-Image Layered",
+  "slug": "qwen-qwen-image-layered",
+  "aka": "",
+  "desc": "Split an image into layers using Qwen-Image Layered.",
+  "url": "https://layer.ai/models/qwen-qwen-image-layered"
+ },
+ {
+  "modality": "image",
+  "name": "Bria FIBO Edit Restore 1.0",
+  "slug": "bria-fibo-edit-restore-image",
+  "aka": "",
+  "desc": "Bria's one-shot photo restoration, trained on licensed data.",
+  "url": "https://layer.ai/models/bria-fibo-edit-restore-image"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen-Image Edit 2511 Multiple Angles",
+  "slug": "qwen-qwen-image-edit-2511-multiple-angles",
+  "aka": "",
+  "desc": "Qwen Image Edit 2511 with the Multiple Angles LoRA. Re-renders the input image from a chosen camera angle.",
+  "url": "https://layer.ai/models/qwen-qwen-image-edit-2511-multiple-angles"
+ },
+ {
+  "modality": "image",
+  "name": "Qwen-Image Edit 2509",
+  "slug": "qwen-qwen-image-edit-2509",
+  "aka": "",
+  "desc": "Advanced image editing model. Enhanced performance for fine-grained manipulation.",
+  "url": "https://layer.ai/models/qwen-qwen-image-edit-2509"
+ },
+ {
+  "modality": "image",
+  "name": "BiRefNet v2",
+  "slug": "nankai-birefnet-v2",
+  "aka": "",
+  "desc": "High-quality image background removal.",
+  "url": "https://layer.ai/models/nankai-birefnet-v2"
+ },
+ {
+  "modality": "image",
+  "name": "Recraft Vectorize Image",
+  "slug": "recraft-recraft-vectorize-image",
+  "aka": "",
+  "desc": "Convert raster images to vector graphics using Recraft.",
+  "url": "https://layer.ai/models/recraft-recraft-vectorize-image"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.1 Kontext [dev]",
+  "slug": "bfl-flux-1-kontext-dev",
+  "aka": "",
+  "desc": "Open-weight, multimodal model for context-aware image editing. Excels at iterative edits via text.",
+  "url": "https://layer.ai/models/bfl-flux-1-kontext-dev"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.1 Kontext [pro]",
+  "slug": "bfl-flux-1-kontext-pro",
+  "aka": "",
+  "desc": "Pro-grade multimodal model for fast, iterative editing, style transfer, and consistency.",
+  "url": "https://layer.ai/models/bfl-flux-1-kontext-pro"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX 1.1 [pro] Ultra",
+  "slug": "bfl-flux-1-1-pro-ultra",
+  "aka": "",
+  "desc": "Delivers ultra-high-res (up to 4MP) images with superior photorealism, detail, and speed.",
+  "url": "https://layer.ai/models/bfl-flux-1-1-pro-ultra"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX 1.1 [pro]",
+  "slug": "bfl-flux-1-1-pro",
+  "aka": "",
+  "desc": "Upgrade to FLUX.1 [pro]. 6x faster with enhanced prompt adherence and high quality for production.",
+  "url": "https://layer.ai/models/bfl-flux-1-1-pro"
+ },
+ {
+  "modality": "image",
+  "name": "FLUX.1 [pro]",
+  "slug": "bfl-flux-1-pro",
+  "aka": "",
+  "desc": "Pro-tier commercial T2I model offering superior prompt adherence, quality, and stylistic outputs.",
+  "url": "https://layer.ai/models/bfl-flux-1-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Wan 3.0",
+  "slug": "alibaba-wan-3-0",
+  "aka": "",
+  "desc": "Alibaba's Wan 3.0 video model with up to 30s clips, 480p/720p/1080p output, and native audio.",
+  "url": "https://layer.ai/models/alibaba-wan-3-0"
+ },
+ {
+  "modality": "video",
+  "name": "Wan 3.0 Reference",
+  "slug": "alibaba-wan-3-0-reference",
+  "aka": "",
+  "desc": "Reference-guided Wan 3.0 video with up to 10 images, 5 videos, and 5 audio files.",
+  "url": "https://layer.ai/models/alibaba-wan-3-0-reference"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3",
+  "slug": "minimax-h3",
+  "aka": "",
+  "desc": "MiniMax H3 (Hailuo-03) open-weight video with native stereo audio at 2K and 24 FPS.",
+  "url": "https://layer.ai/models/minimax-h3"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2.5 Reference",
+  "slug": "bytedance-seedance-v2-5-reference",
+  "aka": "",
+  "desc": "Reference-guided Seedance 2.5 video with up to 30 images, 10 videos, and 10 audio files.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-5-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2.5",
+  "slug": "bytedance-seedance-v2-5",
+  "aka": "",
+  "desc": "ByteDance's Seedance 2.5 video model with up to 30s clips, 480p to 4K output, and native audio.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-5"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2.5 US",
+  "slug": "bytedance-seedance-v2-5-us",
+  "aka": "",
+  "desc": "US-hosted Seedance 2.5 with clips up to 30s from text, frames, or references, and native audio.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-5-us"
+ },
+ {
+  "modality": "video",
+  "name": "Magi-2 1.0 Reference",
+  "slug": "sand-ai-magi-2-reference",
+  "aka": "",
+  "desc": "Reference-guided Magi-2 video with up to 10 images, 5 videos and 5 audio clips.",
+  "url": "https://layer.ai/models/sand-ai-magi-2-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Magi-2 1.0",
+  "slug": "sand-ai-magi-2",
+  "aka": "",
+  "desc": "Sand AI's Magi-2 video model with 1080p clips up to 30s and native audio.",
+  "url": "https://layer.ai/models/sand-ai-magi-2"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3 Max",
+  "slug": "bfl-flux-3-max",
+  "aka": "",
+  "desc": "Black Forest Labs' post-trained FLUX 3 Max video model, with native audio and first/last frame control at 720p or 1080p.",
+  "url": "https://layer.ai/models/bfl-flux-3-max"
+ },
+ {
+  "modality": "video",
+  "name": "Gemini Omni Flash 1.2 Extend",
+  "slug": "google-gemini-omni-flash-1-2-extend",
+  "aka": "",
+  "desc": "Extend a video clip with Gemini Omni Flash 1.2: 3-10 seconds of new footage with synchronized native audio.",
+  "url": "https://layer.ai/models/google-gemini-omni-flash-1-2-extend"
+ },
+ {
+  "modality": "video",
+  "name": "Gemini Omni Flash 1.2",
+  "slug": "google-gemini-omni-flash-1-2",
+  "aka": "",
+  "desc": "Google's multimodal video model: 360p to 4K clips of up to 15 seconds with synchronized native audio from text, a still image, or reference images and clips.",
+  "url": "https://layer.ai/models/google-gemini-omni-flash-1-2"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max Reframe",
+  "slug": "minimax-h3-max-reframe",
+  "aka": "",
+  "desc": "Reframe a video with MiniMax H3 Max, outpainting the new canvas while keeping the source audio and timing.",
+  "url": "https://layer.ai/models/minimax-h3-max-reframe"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max Relight",
+  "slug": "minimax-h3-max-relight",
+  "aka": "",
+  "desc": "Relight a video with MiniMax H3 Max, keeping the source subjects, motion, camera, and audio.",
+  "url": "https://layer.ai/models/minimax-h3-max-relight"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max",
+  "slug": "minimax-h3-max",
+  "aka": "",
+  "desc": "MiniMax H3 Max post-trained video with native stereo audio at 480p, 768p, or 1080p.",
+  "url": "https://layer.ai/models/minimax-h3-max"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max Extend",
+  "slug": "minimax-h3-max-extend",
+  "aka": "",
+  "desc": "Extend a video clip with MiniMax H3 Max: 5-15 seconds of new footage at 480p, 768p, 1080p, or 2K.",
+  "url": "https://layer.ai/models/minimax-h3-max-extend"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max Reference",
+  "slug": "minimax-h3-max-reference",
+  "aka": "",
+  "desc": "Reference-guided MiniMax H3 Max video up to 1080p that follows a reference clip shot for shot while the prompt changes the subject or action.",
+  "url": "https://layer.ai/models/minimax-h3-max-reference"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max Turbo",
+  "slug": "minimax-h3-max-turbo",
+  "aka": "",
+  "desc": "MiniMax H3 Max Turbo post-trained video with native stereo audio at 480p, 768p, or 1080p.",
+  "url": "https://layer.ai/models/minimax-h3-max-turbo"
+ },
+ {
+  "modality": "video",
+  "name": "HeyGen Video 1.0 Reference",
+  "slug": "heygen-video-reference",
+  "aka": "",
+  "desc": "Reference-guided HeyGen Video: new scenes that keep the people, products, and places from your references.",
+  "url": "https://layer.ai/models/heygen-video-reference"
+ },
+ {
+  "modality": "video",
+  "name": "HeyGen Video 1.0",
+  "slug": "heygen-video",
+  "aka": "",
+  "desc": "HeyGen's video model: 5-15 second scenes with native sound at 480p, 768p, 1080p, or 2K.",
+  "url": "https://layer.ai/models/heygen-video"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v4 Flash Video Edit",
+  "slug": "kling-v4-flash-video-edit",
+  "aka": "",
+  "desc": "Edit existing videos quickly with a prompt, reference images, and character elements, at 720p.",
+  "url": "https://layer.ai/models/kling-v4-flash-video-edit"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v4 Video Edit",
+  "slug": "kling-v4-video-edit",
+  "aka": "",
+  "desc": "Edit existing videos with a prompt, reference images, and character elements, at 720p or 1080p.",
+  "url": "https://layer.ai/models/kling-v4-video-edit"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v4",
+  "slug": "kling-v4",
+  "aka": "",
+  "desc": "Generate 720p or 1080p videos up to 30 seconds from a prompt, first and last frames, or reference images, clips, and elements.",
+  "url": "https://layer.ai/models/kling-v4"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v4 Flash Reference",
+  "slug": "kling-v4-flash-reference",
+  "aka": "",
+  "desc": "Generate fast 720p videos from reference images, clips, and character elements.",
+  "url": "https://layer.ai/models/kling-v4-flash-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v4 Flash",
+  "slug": "kling-v4-flash",
+  "aka": "",
+  "desc": "Generate fast 720p videos from a prompt or a first frame.",
+  "url": "https://layer.ai/models/kling-v4-flash"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2",
+  "slug": "bytedance-seedance-v2",
+  "aka": "",
+  "desc": "Professional-grade video model with cinematic quality, up to 4K output, and synchronized audio generation.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2 Reference",
+  "slug": "bytedance-seedance-v2-reference",
+  "aka": "",
+  "desc": "Generate videos guided by reference images, videos, and audio with precise style and character control.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2 Fast Reference",
+  "slug": "bytedance-seedance-v2-fast-reference",
+  "aka": "",
+  "desc": "Fast reference-guided video generation with multi-modal inputs and synchronized audio.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-fast-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2 US",
+  "slug": "bytedance-seedance-v2-us",
+  "aka": "",
+  "desc": "US-hosted Seedance 2 with clips up to 15s from text, frames, or references, 480p to 4K, with audio.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-us"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2 Fast",
+  "slug": "bytedance-seedance-v2-fast",
+  "aka": "",
+  "desc": "Fast, cost-effective variant of Seedance 2 with 720p output and synchronized audio generation.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-fast"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3 Edit",
+  "slug": "bfl-flux-3-edit",
+  "aka": "",
+  "desc": "Edit an existing video with FLUX.3 from a text instruction, preserving motion, timing, and framing.",
+  "url": "https://layer.ai/models/bfl-flux-3-edit"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3 Extend",
+  "slug": "bfl-flux-3-extend",
+  "aka": "",
+  "desc": "Extend an existing video clip with FLUX.3, continuing motion and native audio from the source ending.",
+  "url": "https://layer.ai/models/bfl-flux-3-extend"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3",
+  "slug": "bfl-flux-3",
+  "aka": "",
+  "desc": "Frontier video model from Black Forest Labs with native audio, lipsync, and first/last frame control.",
+  "url": "https://layer.ai/models/bfl-flux-3"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3 Keyframes",
+  "slug": "bfl-flux-3-keyframes",
+  "aka": "",
+  "desc": "Guide FLUX.3 video generation with up to 10 keyframe images pinned across the clip.",
+  "url": "https://layer.ai/models/bfl-flux-3-keyframes"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2.5 Flash",
+  "slug": "bytedance-seedance-v2-5-flash",
+  "aka": "",
+  "desc": "The fast, low-cost tier of Seedance 2.5, with up to 30s clips at 480p or 720p and native audio.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-5-flash"
+ },
+ {
+  "modality": "video",
+  "name": "P-Video 2 Pro",
+  "slug": "pruna-p-video-2-pro",
+  "aka": "",
+  "desc": "Pruna's highest-quality video model, with speed and quality modes at 480p or 768p.",
+  "url": "https://layer.ai/models/pruna-p-video-2-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Gemini Omni Flash 1.1 Reference",
+  "slug": "google-gemini-omni-flash-1-1-reference",
+  "aka": "",
+  "desc": "Reference-guided video generation with up to 10 images and 3 clips of up to 10 seconds each for consistent characters and style.",
+  "url": "https://layer.ai/models/google-gemini-omni-flash-1-1-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Gemini Omni Flash 1.1",
+  "slug": "google-gemini-omni-flash-1-1",
+  "aka": "",
+  "desc": "Google's multimodal video model — 720p, 1080p, or 4K clips with synchronized native audio from text or a still image.",
+  "url": "https://layer.ai/models/google-gemini-omni-flash-1-1"
+ },
+ {
+  "modality": "video",
+  "name": "Grok Imagine Video 1.5",
+  "slug": "xai-grok-imagine-video-1.5",
+  "aka": "",
+  "desc": "xAI's Grok Imagine 1.5 image-to-video model, animating images into 480p or 720p clips.",
+  "url": "https://layer.ai/models/xai-grok-imagine-video-1.5"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Horse 1.1",
+  "slug": "alibaba-happy-horse-1-1",
+  "aka": "",
+  "desc": "Alibaba's text-to-video and image-to-video model generating 720p or 1080p clips with native audio and multilingual lip-sync.",
+  "url": "https://layer.ai/models/alibaba-happy-horse-1-1"
+ },
+ {
+  "modality": "video",
+  "name": "Wan 2.6",
+  "slug": "alibaba-wan-2-6",
+  "aka": "",
+  "desc": "Multimodal video generation model from Alibaba, with native audio support",
+  "url": "https://layer.ai/models/alibaba-wan-2-6"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Horse 1.0",
+  "slug": "alibaba-happy-horse",
+  "aka": "",
+  "desc": "Alibaba's text-to-video and image-to-video model generating 720p or 1080p clips with native audio and multilingual lip-sync.",
+  "url": "https://layer.ai/models/alibaba-happy-horse"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Horse 1.0 Reference",
+  "slug": "alibaba-happy-horse-reference",
+  "aka": "",
+  "desc": "Reference-guided video generation with up to 9 reference images for consistent characters and style.",
+  "url": "https://layer.ai/models/alibaba-happy-horse-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Kling O3 Pro",
+  "slug": "kling-o3-pro",
+  "aka": "",
+  "desc": "Generate high-quality videos from prompts and reference elements, or edit existing footage. Pro tier for premium quality.",
+  "url": "https://layer.ai/models/kling-o3-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Kling O3 4K",
+  "slug": "kling-o3-4k",
+  "aka": "",
+  "desc": "Generate native 4K videos with Kling's Omni 3 model. Cinema-grade output in one step.",
+  "url": "https://layer.ai/models/kling-o3-4k"
+ },
+ {
+  "modality": "video",
+  "name": "Kling O3 4K Reference",
+  "slug": "kling-o3-4k-reference",
+  "aka": "",
+  "desc": "Generate native 4K videos guided by reference images and elements. Cinema-grade output.",
+  "url": "https://layer.ai/models/kling-o3-4k-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Kling V3 Pro",
+  "slug": "kling-v3-pro",
+  "aka": "",
+  "desc": "Generate high-quality videos with advanced control. Pro tier with negative prompts.",
+  "url": "https://layer.ai/models/kling-v3-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Kling V3 4K",
+  "slug": "kling-v3-4k",
+  "aka": "",
+  "desc": "Generate native 4K videos directly from prompts or images. Cinema-grade output in one step.",
+  "url": "https://layer.ai/models/kling-v3-4k"
+ },
+ {
+  "modality": "video",
+  "name": "Grok Imagine Video 1.5 Lite",
+  "slug": "xai-grok-imagine-video-1.5-lite",
+  "aka": "",
+  "desc": "xAI's lower-cost Grok Imagine Video 1.5 Lite, generating 480p, 720p, or 1080p clips from text or a still image.",
+  "url": "https://layer.ai/models/xai-grok-imagine-video-1.5-lite"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.5 Fast",
+  "slug": "lightricks-ltx-v2-5-fast",
+  "aka": "",
+  "desc": "Speed-optimized LTX 2.5 audio-video model with 720p–4K output and clips up to 20 seconds.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-5-fast"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.5 Fast Audio-to-Video",
+  "slug": "lightricks-ltx-v2-5-fast-audio",
+  "aka": "",
+  "desc": "Speed-optimized LTX 2.5 mode that generates video timed to a supplied audio clip.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-5-fast-audio"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.5 Pro",
+  "slug": "lightricks-ltx-v2-5-pro",
+  "aka": "",
+  "desc": "Quality-optimized LTX 2.5 audio-video model for high-fidelity 720p and 1080p output.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-5-pro"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.5 Pro Audio-to-Video",
+  "slug": "lightricks-ltx-v2-5-pro-audio",
+  "aka": "",
+  "desc": "Quality-optimized LTX 2.5 mode for final visuals synchronized to music, dialogue, or soundtrack.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-5-pro-audio"
+ },
+ {
+  "modality": "video",
+  "name": "Vidu Q3 Pro",
+  "slug": "vidu-q3-pro",
+  "aka": "",
+  "desc": "Vidu's Q3 Pro video model with up to 16s clips, 720p/1080p output, and native audio.",
+  "url": "https://layer.ai/models/vidu-q3-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Runway Gen-4.5",
+  "slug": "runway-gen4-5",
+  "aka": "",
+  "desc": "Runway's high-fidelity image-to-video model with improved prompt adherence and motion quality.",
+  "url": "https://layer.ai/models/runway-gen4-5"
+ },
+ {
+  "modality": "video",
+  "name": "Kling O1",
+  "slug": "kling-o1",
+  "aka": "",
+  "desc": "Generate new videos from first and last frame images.",
+  "url": "https://layer.ai/models/kling-o1"
+ },
+ {
+  "modality": "video",
+  "name": "Kling O1 Reference",
+  "slug": "kling-o1-reference",
+  "aka": "",
+  "desc": "Generate new videos guided by prompts, images or videos.",
+  "url": "https://layer.ai/models/kling-o1-reference"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.3",
+  "slug": "lightricks-ltx-v2-3",
+  "aka": "",
+  "desc": "LTX video model with sharper details, cleaner audio, and portrait support for professional content creation.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-3"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.3 Fast",
+  "slug": "lightricks-ltx-v2-3-fast",
+  "aka": "",
+  "desc": "Speed-optimized LTX video model with extended duration support up to 20 seconds and portrait mode.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-3-fast"
+ },
+ {
+  "modality": "video",
+  "name": "Ray 3.2",
+  "slug": "lumalabs-ray-3-2",
+  "aka": "",
+  "desc": "Luma's cinematic video model: generate from text or frames, restyle footage, and reframe to any aspect ratio.",
+  "url": "https://layer.ai/models/lumalabs-ray-3-2"
+ },
+ {
+  "modality": "video",
+  "name": "P-Video",
+  "slug": "pruna-p-video",
+  "aka": "",
+  "desc": "Pruna's fast video model for text-to-video and image-to-video at 720p or 1080p.",
+  "url": "https://layer.ai/models/pruna-p-video"
+ },
+ {
+  "modality": "video",
+  "name": "SeedVR2 Video Upscaler",
+  "slug": "bytedance-seedvr-upscale-video",
+  "aka": "",
+  "desc": "Powerful video upscaling model from ByteDance, optimized for high-quality resolution and fidelity improvement.",
+  "url": "https://layer.ai/models/bytedance-seedvr-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Gemini Omni Flash Reference",
+  "slug": "google-gemini-omni-flash-reference",
+  "aka": "",
+  "desc": "Reference-guided video generation with up to 5 reference images for consistent characters and style.",
+  "url": "https://layer.ai/models/google-gemini-omni-flash-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Bria Video Background Removal",
+  "slug": "bria-video-background-removal",
+  "aka": "",
+  "desc": "Remove video backgrounds for advanced video editing.",
+  "url": "https://layer.ai/models/bria-video-background-removal"
+ },
+ {
+  "modality": "video",
+  "name": "Video Subtitles",
+  "slug": "auto-subtitle",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/auto-subtitle"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Proteus",
+  "slug": "topaz-proteus-upscale-video",
+  "aka": "",
+  "desc": "Topaz's precision video upscaler, enhancing detail without inventing it.",
+  "url": "https://layer.ai/models/topaz-proteus-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Pixelcut Video Background Removal",
+  "slug": "pixelcut-video-background-removal",
+  "aka": "",
+  "desc": "Remove video backgrounds with Pixelcut for clean cutouts.",
+  "url": "https://layer.ai/models/pixelcut-video-background-removal"
+ },
+ {
+  "modality": "video",
+  "name": "Kling V3 Standard",
+  "slug": "kling-v3-standard",
+  "aka": "",
+  "desc": "Generate videos with prompts and images. Standard tier with negative prompts.",
+  "url": "https://layer.ai/models/kling-v3-standard"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance Pro",
+  "slug": "bytedance-seedance-v1-pro",
+  "aka": "",
+  "desc": "High-quality video model. Tuned for maximum visual fidelity and broadcast-quality 1080p output.",
+  "url": "https://layer.ai/models/bytedance-seedance-v1-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Starlight Precise 2.6",
+  "slug": "topaz-starlight-precise-2.6-upscale-video",
+  "aka": "",
+  "desc": "Topaz's generative video upscaler, rebuilding detail that the source never had.",
+  "url": "https://layer.ai/models/topaz-starlight-precise-2.6-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Kling O3 Standard",
+  "slug": "kling-o3-standard",
+  "aka": "",
+  "desc": "Generate videos with prompts, images, or reference elements. Standard tier for balanced quality and speed.",
+  "url": "https://layer.ai/models/kling-o3-standard"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v2.5 Turbo Pro",
+  "slug": "kling-v2-5-turbo-pro",
+  "aka": "",
+  "desc": "High-speed video model. Produces rapid, professional-quality 1080p video for fast-paced content.",
+  "url": "https://layer.ai/models/kling-v2-5-turbo-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Video Upscaler",
+  "slug": "topaz-upscale-video",
+  "aka": "",
+  "desc": "Professional-grade video upscaling solution utilizing Topaz AI technology for high-quality enhancement.",
+  "url": "https://layer.ai/models/topaz-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Seedance 2.6",
+  "slug": "bytedance-seedance-v2-6",
+  "aka": "",
+  "desc": "ByteDance's Seedance 2.6 video model with up to 30s clips, 720p to 4K output, and native audio.",
+  "url": "https://layer.ai/models/bytedance-seedance-v2-6"
+ },
+ {
+  "modality": "video",
+  "name": "Muse Video 2.0 Extend",
+  "slug": "meta-muse-video-2-extend",
+  "aka": "",
+  "desc": "Extend a video clip with Meta's Muse Video 2: 4 to 30 seconds of new footage with native audio.",
+  "url": "https://layer.ai/models/meta-muse-video-2-extend"
+ },
+ {
+  "modality": "video",
+  "name": "Muse Video 2.0 Edit",
+  "slug": "meta-muse-video-2-edit",
+  "aka": "",
+  "desc": "Edit an existing video with Meta's Muse Video 2 from a text instruction and optional references.",
+  "url": "https://layer.ai/models/meta-muse-video-2-edit"
+ },
+ {
+  "modality": "video",
+  "name": "Muse Video 2.0",
+  "slug": "meta-muse-video-2",
+  "aka": "",
+  "desc": "Meta's Muse Video 2: 720p clips from 4 to 30 seconds with native audio.",
+  "url": "https://layer.ai/models/meta-muse-video-2"
+ },
+ {
+  "modality": "video",
+  "name": "Kandinsky Video SR 2.0",
+  "slug": "kandinsky-video-sr-v2",
+  "aka": "",
+  "desc": "Kandinsky's video super-resolution model, upscaling clips 2x, 2.25x or 4x.",
+  "url": "https://layer.ai/models/kandinsky-video-sr-v2"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.5 Layout to Render",
+  "slug": "lightricks-ltx-v2-5-layout-to-render",
+  "aka": "",
+  "desc": "Render a 3D layout clip in the look of a reference image with LTX 2.5, keeping its camera and motion.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-5-layout-to-render"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Wan 1.0 Prime US Extend",
+  "slug": "alibaba-happy-wan-prime-us-extend",
+  "aka": "",
+  "desc": "Extend a video clip on US infrastructure with Happy Wan Prime: 2 to 45 seconds of new footage.",
+  "url": "https://layer.ai/models/alibaba-happy-wan-prime-us-extend"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Wan 1.0 Prime US",
+  "slug": "alibaba-happy-wan-prime-us",
+  "aka": "",
+  "desc": "US-hosted Happy Wan Prime: 2 to 45 second clips at 480p, 720p or 1080p with native audio.",
+  "url": "https://layer.ai/models/alibaba-happy-wan-prime-us"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Wan 1.0 Prime Extend",
+  "slug": "alibaba-happy-wan-prime-extend",
+  "aka": "",
+  "desc": "Extend a video clip with Alibaba's Happy Wan Prime: 2 to 45 seconds of new footage with native audio.",
+  "url": "https://layer.ai/models/alibaba-happy-wan-prime-extend"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Wan 1.0 Prime Edit",
+  "slug": "alibaba-happy-wan-prime-edit",
+  "aka": "",
+  "desc": "Edit an existing video with Alibaba's Happy Wan Prime from a text instruction and optional references.",
+  "url": "https://layer.ai/models/alibaba-happy-wan-prime-edit"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Wan 1.0 Prime",
+  "slug": "alibaba-happy-wan-prime",
+  "aka": "",
+  "desc": "Alibaba's Happy Wan Prime: the higher tier of Happy Wan, 2 to 45 second clips at 480p, 720p or 1080p with native audio.",
+  "url": "https://layer.ai/models/alibaba-happy-wan-prime"
+ },
+ {
+  "modality": "video",
+  "name": "VEED Reframe 1.0",
+  "slug": "veed-reframe",
+  "aka": "",
+  "desc": "Reframe a wide video to vertical 9:16, following the active speaker shot by shot.",
+  "url": "https://layer.ai/models/veed-reframe"
+ },
+ {
+  "modality": "video",
+  "name": "Recast Pro 1.0",
+  "slug": "recast-pro",
+  "aka": "",
+  "desc": "Swap the people in a video for the ones in your photos, keeping the source motion, camera, cuts, and audio.",
+  "url": "https://layer.ai/models/recast-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Descript Lipsync 2.5",
+  "slug": "descript-lipsync-2-5",
+  "aka": "",
+  "desc": "Descript's lipsync model, matching one visible speaker's mouth to replacement speech at the source frame size.",
+  "url": "https://layer.ai/models/descript-lipsync-2-5"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v4.5 Preview",
+  "slug": "kling-v4-5-preview",
+  "aka": "",
+  "desc": "Generate 1080p videos up to 45 seconds from a prompt or first and last frames, with cheap 480p drafts.",
+  "url": "https://layer.ai/models/kling-v4-5-preview"
+ },
+ {
+  "modality": "video",
+  "name": "PixVerse v7",
+  "slug": "pixverse-v7",
+  "aka": "",
+  "desc": "PixVerse v7 video model with clips up to 60 seconds, 480p to 2K output, optional audio, and reference-to-video.",
+  "url": "https://layer.ai/models/pixverse-v7"
+ },
+ {
+  "modality": "video",
+  "name": "Atlas Camera",
+  "slug": "worldlabs-atlas-camera-move",
+  "aka": "",
+  "desc": "World Labs' Atlas moves a camera through a still along the path you draw.",
+  "url": "https://layer.ai/models/worldlabs-atlas-camera-move"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3.1 Fast",
+  "slug": "bfl-flux-3-1-fast",
+  "aka": "",
+  "desc": "The faster, lower-cost FLUX.3.1 video tier with native audio, from 720p up to 4K.",
+  "url": "https://layer.ai/models/bfl-flux-3-1-fast"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3.1",
+  "slug": "bfl-flux-3-1",
+  "aka": "",
+  "desc": "Black Forest Labs' FLUX.3.1 video model with native audio, from 720p up to 4K.",
+  "url": "https://layer.ai/models/bfl-flux-3-1"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Wan 1.0 Extend",
+  "slug": "alibaba-happy-wan-extend",
+  "aka": "",
+  "desc": "Extend a video clip with Alibaba's Happy Wan: 2 to 45 seconds of new footage with native audio.",
+  "url": "https://layer.ai/models/alibaba-happy-wan-extend"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Wan 1.0 Edit",
+  "slug": "alibaba-happy-wan-edit",
+  "aka": "",
+  "desc": "Edit an existing video with Alibaba's Happy Wan from a text instruction and optional references.",
+  "url": "https://layer.ai/models/alibaba-happy-wan-edit"
+ },
+ {
+  "modality": "video",
+  "name": "Happy Wan 1.0",
+  "slug": "alibaba-happy-wan",
+  "aka": "",
+  "desc": "Alibaba's Happy Wan video model: 2 to 45 second clips at 480p, 720p or 1080p with native audio.",
+  "url": "https://layer.ai/models/alibaba-happy-wan"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.5 Alpha Matting",
+  "slug": "lightricks-ltx-v2-5-alpha-matting",
+  "aka": "",
+  "desc": "Slower, highest-quality video matting that keeps effects, hair and motion blur.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-5-alpha-matting"
+ },
+ {
+  "modality": "video",
+  "name": "Seed Audio 1.5 Video Translation",
+  "slug": "seed-audio-1-5-video-translation",
+  "aka": "",
+  "desc": "Dub an English or Chinese clip into another language.",
+  "url": "https://layer.ai/models/seed-audio-1-5-video-translation"
+ },
+ {
+  "modality": "video",
+  "name": "HeyGen Avatar 6 Turbo Reference",
+  "slug": "heygen-avatar-6-turbo-reference",
+  "aka": "",
+  "desc": "The fast, lower-cost tier of HeyGen Avatar 6 Reference: a reference video of an animated character speaks any audio track.",
+  "url": "https://layer.ai/models/heygen-avatar-6-turbo-reference"
+ },
+ {
+  "modality": "video",
+  "name": "HeyGen Avatar 6 Turbo",
+  "slug": "heygen-avatar-6-turbo",
+  "aka": "",
+  "desc": "The fast, lower-cost tier of HeyGen Avatar 6: a photo of a person speaks any audio track.",
+  "url": "https://layer.ai/models/heygen-avatar-6-turbo"
+ },
+ {
+  "modality": "video",
+  "name": "HeyGen Avatar 6 Reference",
+  "slug": "heygen-avatar-6-reference",
+  "aka": "",
+  "desc": "HeyGen Avatar 6 for animated and illustrated characters: a reference video of the character speaks any audio track.",
+  "url": "https://layer.ai/models/heygen-avatar-6-reference"
+ },
+ {
+  "modality": "video",
+  "name": "HeyGen Avatar 6",
+  "slug": "heygen-avatar-6",
+  "aka": "",
+  "desc": "HeyGen's talking-avatar model: a photo of a person speaks any audio track with natural lip-sync and expression.",
+  "url": "https://layer.ai/models/heygen-avatar-6"
+ },
+ {
+  "modality": "video",
+  "name": "Gemini Omni Flash 1.2 Upscale",
+  "slug": "google-gemini-omni-flash-1-2-upscale",
+  "aka": "",
+  "desc": "Upscale a video to 720p, 1080p, or 4K with Google's Gemini Omni Flash 1.2.",
+  "url": "https://layer.ai/models/google-gemini-omni-flash-1-2-upscale"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.3 22B",
+  "slug": "lightricks-ltx-v2-3-22b",
+  "aka": "",
+  "desc": "Open-weights LTX 2.3 that trains on your clips: teach it a character, style or motion, then generate with it.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-3-22b"
+ },
+ {
+  "modality": "video",
+  "name": "Bria Video Green Screen",
+  "slug": "bria-video-green-screen",
+  "aka": "",
+  "desc": "Bria's chroma keyer for footage shot on a green screen, with spill suppression.",
+  "url": "https://layer.ai/models/bria-video-green-screen"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3 Max Keyframes",
+  "slug": "bfl-flux-3-max-keyframes",
+  "aka": "",
+  "desc": "Guide FLUX 3 Max video with up to 10 keyframe images spaced across a 720p or 1080p clip.",
+  "url": "https://layer.ai/models/bfl-flux-3-max-keyframes"
+ },
+ {
+  "modality": "video",
+  "name": "OmniHuman v2",
+  "slug": "bytedance-omnihuman-v2",
+  "aka": "",
+  "desc": "ByteDance OmniHuman v2 animates a still photo from audio, with optional prompt control of motion and camera.",
+  "url": "https://layer.ai/models/bytedance-omnihuman-v2"
+ },
+ {
+  "modality": "video",
+  "name": "Mirelo SFX 2.0 Video to Video",
+  "slug": "mirelo-sfx-2-video-to-video",
+  "aka": "",
+  "desc": "Adds synchronized sound effects and returns the video with its new soundtrack.",
+  "url": "https://layer.ai/models/mirelo-sfx-2-video-to-video"
+ },
+ {
+  "modality": "video",
+  "name": "Mureka Lyrics Video 1.0",
+  "slug": "mureka-lyrics-video",
+  "aka": "",
+  "desc": "A formatted lyrics video from an audio track.",
+  "url": "https://layer.ai/models/mureka-lyrics-video"
+ },
+ {
+  "modality": "video",
+  "name": "Decart Lucy Restyle",
+  "slug": "decart-lucy-restyle",
+  "aka": "",
+  "desc": "Restyle a video from a prompt, keeping its motion and detail.",
+  "url": "https://layer.ai/models/decart-lucy-restyle"
+ },
+ {
+  "modality": "video",
+  "name": "HeyGen Translate Speed",
+  "slug": "heygen-translate-speed",
+  "aka": "",
+  "desc": "Faster lip-synced translation of a clip.",
+  "url": "https://layer.ai/models/heygen-translate-speed"
+ },
+ {
+  "modality": "video",
+  "name": "HeyGen Translate Precision",
+  "slug": "heygen-translate-precision",
+  "aka": "",
+  "desc": "Translate a clip into another language with re-synced lips.",
+  "url": "https://layer.ai/models/heygen-translate-precision"
+ },
+ {
+  "modality": "video",
+  "name": "ElevenLabs Dubbing",
+  "slug": "elevenlabs-dubbing",
+  "aka": "",
+  "desc": "Dub a clip's speech into another language in the speakers' own voices.",
+  "url": "https://layer.ai/models/elevenlabs-dubbing"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.3 Quality Clean Plate",
+  "slug": "lightricks-ltx-v2-3-quality-clean-plate",
+  "aka": "",
+  "desc": "Remove the people from a clip, leaving the empty set.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-3-quality-clean-plate"
+ },
+ {
+  "modality": "video",
+  "name": "VOID Video Inpainting",
+  "slug": "void-video-inpainting",
+  "aka": "",
+  "desc": "Remove an object and every interaction it causes in the scene.",
+  "url": "https://layer.ai/models/void-video-inpainting"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max Recast",
+  "slug": "minimax-h3-max-recast",
+  "aka": "",
+  "desc": "Recast the people in a video with MiniMax H3 Max, keeping the source motion, camera, cuts, and audio.",
+  "url": "https://layer.ai/models/minimax-h3-max-recast"
+ },
+ {
+  "modality": "video",
+  "name": "P-Video Replace",
+  "slug": "pruna-p-video-replace",
+  "aka": "",
+  "desc": "Pruna's character swap: replaces the person in a video with one from reference images.",
+  "url": "https://layer.ai/models/pruna-p-video-replace"
+ },
+ {
+  "modality": "video",
+  "name": "P-Video Animate",
+  "slug": "pruna-p-video-animate",
+  "aka": "",
+  "desc": "Pruna's motion transfer: a reference image performs the motion and audio of a source video.",
+  "url": "https://layer.ai/models/pruna-p-video-animate"
+ },
+ {
+  "modality": "video",
+  "name": "P-Video Edit",
+  "slug": "pruna-p-video-edit",
+  "aka": "",
+  "desc": "Pruna's video editor: change a clip of up to 15 seconds with a prompt and optional reference images.",
+  "url": "https://layer.ai/models/pruna-p-video-edit"
+ },
+ {
+  "modality": "video",
+  "name": "P-Video Avatar TTS",
+  "slug": "pruna-p-video-avatar-tts",
+  "aka": "",
+  "desc": "Pruna's talking avatar that voices a written script with a built-in voice.",
+  "url": "https://layer.ai/models/pruna-p-video-avatar-tts"
+ },
+ {
+  "modality": "video",
+  "name": "P-Video Avatar",
+  "slug": "pruna-p-video-avatar",
+  "aka": "",
+  "desc": "Pruna's fast, low-cost talking avatar: a photo lip-synced to an audio track.",
+  "url": "https://layer.ai/models/pruna-p-video-avatar"
+ },
+ {
+  "modality": "video",
+  "name": "P-Video 2",
+  "slug": "pruna-p-video-2",
+  "aka": "",
+  "desc": "Pruna's quality-focused successor to P-Video, at 720p or 1080p.",
+  "url": "https://layer.ai/models/pruna-p-video-2"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max 3D to Video",
+  "slug": "minimax-h3-max-3d-to-video",
+  "aka": "",
+  "desc": "Render a Blender proxy animation as realistic video with MiniMax H3 Max, keeping its camera and motion.",
+  "url": "https://layer.ai/models/minimax-h3-max-3d-to-video"
+ },
+ {
+  "modality": "video",
+  "name": "PixVerse VibeMV 1.0",
+  "slug": "pixverse-vibemv",
+  "aka": "",
+  "desc": "PixVerse music video model that turns a song into a full video timed to the track.",
+  "url": "https://layer.ai/models/pixverse-vibemv"
+ },
+ {
+  "modality": "video",
+  "name": "Kling V2.6 Standard Motion Control",
+  "slug": "kling-v2-6-standard-motion-control",
+  "aka": "",
+  "desc": "Kling's motion control: the character in your image performs the motion of a reference video.",
+  "url": "https://layer.ai/models/kling-v2-6-standard-motion-control"
+ },
+ {
+  "modality": "video",
+  "name": "Kling V2.6 Pro Motion Control",
+  "slug": "kling-v2-6-pro-motion-control",
+  "aka": "",
+  "desc": "Kling's motion control: the character in your image performs the motion of a reference video.",
+  "url": "https://layer.ai/models/kling-v2-6-pro-motion-control"
+ },
+ {
+  "modality": "video",
+  "name": "Kling V3 Standard Motion Control",
+  "slug": "kling-v3-standard-motion-control",
+  "aka": "",
+  "desc": "Kling's motion control: the character in your image performs the motion of a reference video.",
+  "url": "https://layer.ai/models/kling-v3-standard-motion-control"
+ },
+ {
+  "modality": "video",
+  "name": "Kling V3 Pro Motion Control",
+  "slug": "kling-v3-pro-motion-control",
+  "aka": "",
+  "desc": "Kling's motion control: the character in your image performs the motion of a reference video.",
+  "url": "https://layer.ai/models/kling-v3-pro-motion-control"
+ },
+ {
+  "modality": "video",
+  "name": "Genjutsu Object Swap",
+  "slug": "higgsfield-genjutsu-object-swap",
+  "aka": "",
+  "desc": "Higgsfield's video model that swaps an object in a source clip for one shown in reference images.",
+  "url": "https://layer.ai/models/higgsfield-genjutsu-object-swap"
+ },
+ {
+  "modality": "video",
+  "name": "Genjutsu Motion Transfer",
+  "slug": "higgsfield-genjutsu-motion-transfer",
+  "aka": "",
+  "desc": "Higgsfield's video model that moves a referenced character through the motion of a source clip.",
+  "url": "https://layer.ai/models/higgsfield-genjutsu-motion-transfer"
+ },
+ {
+  "modality": "video",
+  "name": "LTX Video 2.3 Quality Outpaint",
+  "slug": "lightricks-ltx-v2-3-quality-outpaint",
+  "aka": "",
+  "desc": "Spatially outpaint a source video to a new aspect ratio with LTX 2.3 Quality.",
+  "url": "https://layer.ai/models/lightricks-ltx-v2-3-quality-outpaint"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Max Lip Sync",
+  "slug": "minimax-h3-max-lip-sync",
+  "aka": "",
+  "desc": "MiniMax H3 Max lip-sync: animate a still to a voice track at 480p, 768p, 1080p, or 2K.",
+  "url": "https://layer.ai/models/minimax-h3-max-lip-sync"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3 Video Upscale Creative",
+  "slug": "bfl-flux-video-upscale-creative",
+  "aka": "",
+  "desc": "FLUX.3-powered video upscaler that adds detail, up to 4K.",
+  "url": "https://layer.ai/models/bfl-flux-video-upscale-creative"
+ },
+ {
+  "modality": "video",
+  "name": "FLUX.3 Video Upscale",
+  "slug": "bfl-flux-video-upscale",
+  "aka": "",
+  "desc": "FLUX.3-powered source-faithful video upscaler, up to 4K.",
+  "url": "https://layer.ai/models/bfl-flux-video-upscale"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz SDR to HDR",
+  "slug": "topaz-sdr-to-hdr-video",
+  "aka": "",
+  "desc": "Topaz SDR-to-HDR conversion for grading and mastering.",
+  "url": "https://layer.ai/models/topaz-sdr-to-hdr-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Themis 2",
+  "slug": "topaz-themis-2-deblur-video",
+  "aka": "",
+  "desc": "Topaz motion deblur, faithful to the source footage.",
+  "url": "https://layer.ai/models/topaz-themis-2-deblur-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Nyx HF",
+  "slug": "topaz-nyx-hf-denoise-video",
+  "aka": "",
+  "desc": "Topaz's precision video denoiser for pipeline-ready output.",
+  "url": "https://layer.ai/models/topaz-nyx-hf-denoise-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Nyx XL",
+  "slug": "topaz-nyx-xl-denoise-video",
+  "aka": "",
+  "desc": "Topaz's video denoiser tuned for extreme noise.",
+  "url": "https://layer.ai/models/topaz-nyx-xl-denoise-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Nyx Fast",
+  "slug": "topaz-nyx-fast-denoise-video",
+  "aka": "",
+  "desc": "Topaz's half-price video denoiser for high-volume work.",
+  "url": "https://layer.ai/models/topaz-nyx-fast-denoise-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Nyx",
+  "slug": "topaz-nyx-denoise-video",
+  "aka": "",
+  "desc": "Topaz's high-quality video denoiser, preserving texture.",
+  "url": "https://layer.ai/models/topaz-nyx-denoise-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Aion",
+  "slug": "topaz-aion-interpolate-video",
+  "aka": "",
+  "desc": "Topaz's frame interpolator for extreme and complex motion.",
+  "url": "https://layer.ai/models/topaz-aion-interpolate-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Chronos",
+  "slug": "topaz-chronos-interpolate-video",
+  "aka": "",
+  "desc": "Topaz's frame interpolator tuned for real-world motion.",
+  "url": "https://layer.ai/models/topaz-chronos-interpolate-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Apollo",
+  "slug": "topaz-apollo-interpolate-video",
+  "aka": "",
+  "desc": "Topaz's general-purpose frame interpolator, retiming footage up to 120fps.",
+  "url": "https://layer.ai/models/topaz-apollo-interpolate-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Proteus Natural",
+  "slug": "topaz-proteus-natural-upscale-video",
+  "aka": "",
+  "desc": "Topaz's softer precision upscaler, tuned to look untouched.",
+  "url": "https://layer.ai/models/topaz-proteus-natural-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Starlight Mini",
+  "slug": "topaz-starlight-mini-upscale-video",
+  "aka": "",
+  "desc": "Topaz's generative video upscaler tuned for archival restoration.",
+  "url": "https://layer.ai/models/topaz-starlight-mini-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Rhea",
+  "slug": "topaz-rhea-upscale-video",
+  "aka": "",
+  "desc": "Topaz's maximum-detail precision upscaler.",
+  "url": "https://layer.ai/models/topaz-rhea-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Theia Fine Tune Detail",
+  "slug": "topaz-theia-fine-tune-detail-upscale-video",
+  "aka": "",
+  "desc": "Topaz's manually tuned precision upscaler, biased toward detail.",
+  "url": "https://layer.ai/models/topaz-theia-fine-tune-detail-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Iris",
+  "slug": "topaz-iris-upscale-video",
+  "aka": "",
+  "desc": "Topaz's precision upscaler specialized in recovering facial detail.",
+  "url": "https://layer.ai/models/topaz-iris-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Artemis High Quality",
+  "slug": "topaz-artemis-high-quality-upscale-video",
+  "aka": "",
+  "desc": "Topaz's precision upscaler that denoises and sharpens as it enlarges.",
+  "url": "https://layer.ai/models/topaz-artemis-high-quality-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Gaia 2",
+  "slug": "topaz-gaia-2-upscale-video",
+  "aka": "",
+  "desc": "Topaz's animation-tuned precision upscaler, and its cheapest tier.",
+  "url": "https://layer.ai/models/topaz-gaia-2-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Dione DV",
+  "slug": "topaz-dione-dv-upscale-video",
+  "aka": "",
+  "desc": "Topaz's deinterlacing precision upscaler for legacy tape sources.",
+  "url": "https://layer.ai/models/topaz-dione-dv-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Astra 2",
+  "slug": "topaz-astra-2-upscale-video",
+  "aka": "",
+  "desc": "Topaz's creative video upscaler, reinventing detail for maximum visual impact.",
+  "url": "https://layer.ai/models/topaz-astra-2-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Gaia CG",
+  "slug": "topaz-gaia-cg-upscale-video",
+  "aka": "",
+  "desc": "Topaz's precision upscaler for rendered and CG video.",
+  "url": "https://layer.ai/models/topaz-gaia-cg-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Gaia HQ",
+  "slug": "topaz-gaia-hq-upscale-video",
+  "aka": "",
+  "desc": "Topaz's precision upscaler for refining already-clean footage.",
+  "url": "https://layer.ai/models/topaz-gaia-hq-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Starlight Fast 2",
+  "slug": "topaz-starlight-fast-2-upscale-video",
+  "aka": "",
+  "desc": "The fastest and cheapest tier of Topaz's generative video upscaler.",
+  "url": "https://layer.ai/models/topaz-starlight-fast-2-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Starlight HQ",
+  "slug": "topaz-starlight-hq-upscale-video",
+  "aka": "",
+  "desc": "Topaz's highest-quality generative video upscaler.",
+  "url": "https://layer.ai/models/topaz-starlight-hq-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "Topaz Starlight Sharp",
+  "slug": "topaz-starlight-sharp-upscale-video",
+  "aka": "",
+  "desc": "Topaz's faster generative video upscaler with sharper output.",
+  "url": "https://layer.ai/models/topaz-starlight-sharp-upscale-video"
+ },
+ {
+  "modality": "video",
+  "name": "VEED Lipsync 2.0",
+  "slug": "veed-lipsync-2",
+  "aka": "",
+  "desc": "Production-quality lipsync that re-articulates a source video to match any new audio track.",
+  "url": "https://layer.ai/models/veed-lipsync-2"
+ },
+ {
+  "modality": "video",
+  "name": "LatentSync",
+  "slug": "latentsync",
+  "aka": "",
+  "desc": "Fast, affordable video-to-video lipsync that syncs mouth motion to any audio track.",
+  "url": "https://layer.ai/models/latentsync"
+ },
+ {
+  "modality": "video",
+  "name": "sync.so Lipsync 2 Pro",
+  "slug": "sync-lipsync-2-pro",
+  "aka": "",
+  "desc": "High-quality realistic lipsync that preserves unique facial details from any new audio track.",
+  "url": "https://layer.ai/models/sync-lipsync-2-pro"
+ },
+ {
+  "modality": "video",
+  "name": "sync.so Lipsync 3",
+  "slug": "sync-lipsync-3",
+  "aka": "",
+  "desc": "sync.so lipsync model re-articulating a source video to any new audio track.",
+  "url": "https://layer.ai/models/sync-lipsync-3"
+ },
+ {
+  "modality": "video",
+  "name": "sync.so Avatar (Image to Video)",
+  "slug": "sync-lipsync-3-image-to-video",
+  "aka": "",
+  "desc": "Turns a single still image into a talking character lip-synced to a voice track.",
+  "url": "https://layer.ai/models/sync-lipsync-3-image-to-video"
+ },
+ {
+  "modality": "video",
+  "name": "OmniHuman 1.5",
+  "slug": "bytedance-omnihuman-v1-5",
+  "aka": "",
+  "desc": "ByteDance's OmniHuman 1.5, bringing a still photo to life from audio with improved motion and expression.",
+  "url": "https://layer.ai/models/bytedance-omnihuman-v1-5"
+ },
+ {
+  "modality": "video",
+  "name": "VEED Subtitles",
+  "slug": "veed-subtitles",
+  "aka": "",
+  "desc": "",
+  "url": "https://layer.ai/models/veed-subtitles"
+ },
+ {
+  "modality": "video",
+  "name": "SAM 3.1 Video",
+  "slug": "sam-3-1-video",
+  "aka": "",
+  "desc": "Meta's SAM 3.1 for multi-object video segmentation and tracking.",
+  "url": "https://layer.ai/models/sam-3-1-video"
+ },
+ {
+  "modality": "video",
+  "name": "Sonilo Video Music 1.1",
+  "slug": "sonilo-v1-1-video-to-video-music",
+  "aka": "",
+  "desc": "Mux frame-synced, licensed music onto any video; optionally keep original speech.",
+  "url": "https://layer.ai/models/sonilo-v1-1-video-to-video-music"
+ },
+ {
+  "modality": "video",
+  "name": "Sonilo Video Sound Effects 1.1",
+  "slug": "sonilo-v1-1-video-to-video-sound-effects",
+  "aka": "",
+  "desc": "Add synchronized, royalty-free sound effects mixed into the finished video.",
+  "url": "https://layer.ai/models/sonilo-v1-1-video-to-video-sound-effects"
+ },
+ {
+  "modality": "video",
+  "name": "MiniMax H3 Reference",
+  "slug": "minimax-h3-reference",
+  "aka": "",
+  "desc": "Reference-guided MiniMax H3 video at 2K that follows a reference clip shot for shot while the prompt changes the subject or action.",
+  "url": "https://layer.ai/models/minimax-h3-reference"
+ },
+ {
+  "modality": "video",
+  "name": "Bria Video Background Removal v3",
+  "slug": "bria-video-background-removal-v3",
+  "aka": "",
+  "desc": "Fast, general video background removal onto a transparent background.",
+  "url": "https://layer.ai/models/bria-video-background-removal-v3"
+ },
+ {
+  "modality": "video",
+  "name": "Gemini Omni Flash",
+  "slug": "google-gemini-omni-flash",
+  "aka": "",
+  "desc": "Google's fast multimodal video model — 720p clips with synchronized native audio from text or a still image.",
+  "url": "https://layer.ai/models/google-gemini-omni-flash"
+ },
+ {
+  "modality": "video",
+  "name": "PixVerse v6",
+  "slug": "pixverse-v6",
+  "aka": "",
+  "desc": "PixVerse v6 video model with improved quality over v5.5 and audio generation, supporting up to 1080p resolution.",
+  "url": "https://layer.ai/models/pixverse-v6"
+ },
+ {
+  "modality": "video",
+  "name": "Grok Imagine Video",
+  "slug": "xai-grok-imagine-video",
+  "aka": "",
+  "desc": "xAI's video generation model capable of creating high-quality 720p video from text and images.",
+  "url": "https://layer.ai/models/xai-grok-imagine-video"
+ },
+ {
+  "modality": "video",
+  "name": "Grok Imagine Video Extend",
+  "slug": "xai-grok-imagine-video-extend",
+  "aka": "",
+  "desc": "Extend an existing video with xAI's Grok Imagine, continuing motion from the source ending.",
+  "url": "https://layer.ai/models/xai-grok-imagine-video-extend"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v2.6 Pro",
+  "slug": "kling-v2-6-pro",
+  "aka": "",
+  "desc": "Generate videos from images with native audio generation and fluid motion.",
+  "url": "https://layer.ai/models/kling-v2-6-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Bria Video Increase Resolution",
+  "slug": "bria-video-increase-resolution",
+  "aka": "",
+  "desc": "Bria's advanced AI technology designed to increase the resolution of video content efficiently.",
+  "url": "https://layer.ai/models/bria-video-increase-resolution"
+ },
+ {
+  "modality": "video",
+  "name": "Minimax Hailuo-2.3 Pro",
+  "slug": "minimax-hailuo-2-3-pro",
+  "aka": "",
+  "desc": "Pro tier of the Hailuo T2V series. Cinematic quality with superior coherence, detail, and artistic control.",
+  "url": "https://layer.ai/models/minimax-hailuo-2-3-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Minimax Hailuo-2.3 Standard",
+  "slug": "minimax-hailuo-2-3-standard",
+  "aka": "",
+  "desc": "Standard-tier video model. Improved prompt understanding and visual consistency for daily creation.",
+  "url": "https://layer.ai/models/minimax-hailuo-2-3-standard"
+ },
+ {
+  "modality": "video",
+  "name": "Wan 2.5",
+  "slug": "alibaba-wan-2-5",
+  "aka": "",
+  "desc": "Powerful video model. Optimized for 1080p cinematic quality and consistency.",
+  "url": "https://layer.ai/models/alibaba-wan-2-5"
+ },
+ {
+  "modality": "video",
+  "name": "PixVerse v5",
+  "slug": "pixverse-v5",
+  "aka": "",
+  "desc": "Powerful, user-friendly video model producing high-quality, stylized 1080p video with consistent motion.",
+  "url": "https://layer.ai/models/pixverse-v5"
+ },
+ {
+  "modality": "video",
+  "name": "OmniHuman",
+  "slug": "bytedance-omnihuman",
+  "aka": "",
+  "desc": "Advanced video model bringing a still image of a person to life using audio, producing expressive videos.",
+  "url": "https://layer.ai/models/bytedance-omnihuman"
+ },
+ {
+  "modality": "video",
+  "name": "ESRGAN Video Upscaler",
+  "slug": "esrgan-video-upscaler",
+  "aka": "",
+  "desc": "ESRGAN model for video upscaling, enhancing resolution and detail.",
+  "url": "https://layer.ai/models/esrgan-video-upscaler"
+ },
+ {
+  "modality": "video",
+  "name": "Minimax Hailuo-02 Pro",
+  "slug": "minimax-hailuo-2-pro",
+  "aka": "",
+  "desc": "Premium video model engineered for professional-grade 1080p output, superior fidelity, and smoother motion.",
+  "url": "https://layer.ai/models/minimax-hailuo-2-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Minimax Hailuo-02 Standard",
+  "slug": "minimax-hailuo-2-standard",
+  "aka": "",
+  "desc": "Robust video model producing crisp 768p video. Offers a solid balance of quality and reliable performance.",
+  "url": "https://layer.ai/models/minimax-hailuo-2-standard"
+ },
+ {
+  "modality": "video",
+  "name": "Minimax Hailuo-2.3 Fast",
+  "slug": "minimax-hailuo-2-3-fast",
+  "aka": "",
+  "desc": "High-speed T2V variant. Optimized for rapid creation, iteration, and social media content workflows.",
+  "url": "https://layer.ai/models/minimax-hailuo-2-3-fast"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v2.1 Master",
+  "slug": "kling-v21-master",
+  "aka": "",
+  "desc": "Premium 1080p video model. Maximum visual fidelity, capturing intricate details and lifelike expressions.",
+  "url": "https://layer.ai/models/kling-v21-master"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v2.1 Pro",
+  "slug": "kling-v21-pro",
+  "aka": "",
+  "desc": "Refined Kling model delivering professional-grade 1080p video with improved clarity and motion.",
+  "url": "https://layer.ai/models/kling-v21-pro"
+ },
+ {
+  "modality": "video",
+  "name": "Framepack",
+  "slug": "layer-framepack",
+  "aka": "",
+  "desc": "Highly efficient, open-source I2V model that generates video by predicting the next frame.",
+  "url": "https://layer.ai/models/layer-framepack"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v2.0 Master",
+  "slug": "kling-v2-master",
+  "aka": "",
+  "desc": "Master-grade video model. Enhanced realism and physics simulation for cinematic, high-impact clips.",
+  "url": "https://layer.ai/models/kling-v2-master"
+ },
+ {
+  "modality": "video",
+  "name": "Runway Aleph 2",
+  "slug": "runway-aleph2",
+  "aka": "",
+  "desc": "Runway's video-to-video model for restyling and transforming existing footage from a prompt.",
+  "url": "https://layer.ai/models/runway-aleph2"
+ },
+ {
+  "modality": "video",
+  "name": "Runway Gen-4 Turbo",
+  "slug": "runway-gen4-turbo",
+  "aka": "",
+  "desc": "Runway's speed-optimized image-to-video model for rapid, high-quality clip generation.",
+  "url": "https://layer.ai/models/runway-gen4-turbo"
+ },
+ {
+  "modality": "video",
+  "name": "Minimax Video 01 Live",
+  "slug": "minimax-video-01-live",
+  "aka": "",
+  "desc": "Specialized video model. Optimized for a dynamic, live-action feel with naturalistic camera work.",
+  "url": "https://layer.ai/models/minimax-video-01-live"
+ },
+ {
+  "modality": "video",
+  "name": "Minimax Video 01",
+  "slug": "minimax-video-01",
+  "aka": "",
+  "desc": "Accessible video model. Generates engaging 720p clips from text with good visual consistency.",
+  "url": "https://layer.ai/models/minimax-video-01"
+ },
+ {
+  "modality": "video",
+  "name": "Kling v1.6 Pro",
+  "slug": "kling-v1-6-pro",
+  "aka": "",
+  "desc": "Powerful video model for high-fidelity, imaginative content with complex character motion.",
+  "url": "https://layer.ai/models/kling-v1-6-pro"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo v3.0",
+  "slug": "tripo3d-v3-0",
+  "aka": "",
+  "desc": "3D model for production-quality assets with superior textures and clean geometry.",
+  "url": "https://layer.ai/models/tripo3d-v3-0"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy V6",
+  "slug": "meshy-v6",
+  "aka": "",
+  "desc": "Meshy V6. High-fidelity 3D asset creation focusing on PBR, quad mesh, and face rigging.",
+  "url": "https://layer.ai/models/meshy-v6"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy Rigging",
+  "slug": "meshy-rigging",
+  "aka": "",
+  "desc": "Auto-rigs humanoid 3D models and optionally applies a preset animation, returning rigged GLB/FBX.",
+  "url": "https://layer.ai/models/meshy-rigging"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo v3.1",
+  "slug": "tripo3d-v3-1",
+  "aka": "",
+  "desc": "High-detail Tripo model for production assets with dense geometry and refined textures.",
+  "url": "https://layer.ai/models/tripo3d-v3-1"
+ },
+ {
+  "modality": "3d",
+  "name": "Hunyuan 3D v3.1 Pro",
+  "slug": "tencent-hunyuan3d-v3-1-pro",
+  "aka": "",
+  "desc": "Hunyuan 3D model with enhanced quality over 3.0 and PBR material support.",
+  "url": "https://layer.ai/models/tencent-hunyuan3d-v3-1-pro"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo Animate",
+  "slug": "tripo3d-animate",
+  "aka": "",
+  "desc": "Rigs a 3D mesh and applies a preset animation from the animation library, returning an animated GLB.",
+  "url": "https://layer.ai/models/tripo3d-animate"
+ },
+ {
+  "modality": "3d",
+  "name": "Hi3D Parts",
+  "slug": "hitem3d-hi3d-parts",
+  "aka": "",
+  "desc": "Splits a 3D model into parts for editing, printing, or modular asset workflows.",
+  "url": "https://layer.ai/models/hitem3d-hi3d-parts"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo Remesh",
+  "slug": "tripo3d-remesh",
+  "aka": "",
+  "desc": "Rebuilds a high-poly 3D mesh as a low-poly model at a target face count, baking the original textures onto the result.",
+  "url": "https://layer.ai/models/tripo3d-remesh"
+ },
+ {
+  "modality": "3d",
+  "name": "Rodin Gen-1.5",
+  "slug": "hyper3d-rodin",
+  "aka": "",
+  "desc": "Advanced 3D generation model creating high-quality, textured T-pose avatars from a single image.",
+  "url": "https://layer.ai/models/hyper3d-rodin"
+ },
+ {
+  "modality": "3d",
+  "name": "Bytedance Seed3D 3.0",
+  "slug": "bytedance-seed3d-3-0",
+  "aka": "",
+  "desc": "ByteDance's Seed3D 3.0 turns a front view, or up to four views, into a textured 3D model with PBR maps.",
+  "url": "https://layer.ai/models/bytedance-seed3d-3-0"
+ },
+ {
+  "modality": "3d",
+  "name": "Bytedance Seed3D 3.0 Texture",
+  "slug": "bytedance-seed3d-3-0-texture",
+  "aka": "",
+  "desc": "Paints PBR textures onto an existing GLB mesh from a reference image, at 4K or 8K.",
+  "url": "https://layer.ai/models/bytedance-seed3d-3-0-texture"
+ },
+ {
+  "modality": "3d",
+  "name": "Atlas Mesh",
+  "slug": "worldlabs-atlas-mesh",
+  "aka": "",
+  "desc": "World Labs' Atlas turns a world's gaussian splat into a textured mesh.",
+  "url": "https://layer.ai/models/worldlabs-atlas-mesh"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy V7.5",
+  "slug": "meshy-v7.5",
+  "aka": "",
+  "desc": "Meshy V7.5. Text, image, and multi-image to 3D with PBR, quad mesh, 4K geometry, and optional rigging.",
+  "url": "https://layer.ai/models/meshy-v7.5"
+ },
+ {
+  "modality": "3d",
+  "name": "Hunyuan 3D v3.6",
+  "slug": "tencent-hunyuan3d-v3-6",
+  "aka": "",
+  "desc": "Hunyuan 3D textured meshes from text, one image or multiple views, with PBR materials.",
+  "url": "https://layer.ai/models/tencent-hunyuan3d-v3-6"
+ },
+ {
+  "modality": "3d",
+  "name": "Idol 1.0 Max",
+  "slug": "speridlabs-idol-max",
+  "aka": "",
+  "desc": "One image to a game-ready 30k-triangle mesh, repainted from the image, with an optional rig and clips.",
+  "url": "https://layer.ai/models/speridlabs-idol-max"
+ },
+ {
+  "modality": "3d",
+  "name": "Idol 1.0 Max Turbo",
+  "slug": "speridlabs-idol-max-turbo",
+  "aka": "",
+  "desc": "Idol Max's fast path: a game-ready mesh from one image at half the cost, with an optional rig and clips.",
+  "url": "https://layer.ai/models/speridlabs-idol-max-turbo"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo H3.5",
+  "slug": "tripo3d-h3-5",
+  "aka": "",
+  "desc": "Tripo's highest-detail model: up to 2 million faces, or 5 million with detailed geometry.",
+  "url": "https://layer.ai/models/tripo3d-h3-5"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy N1 Retexture",
+  "slug": "meshy-n1-retexture",
+  "aka": "",
+  "desc": "Paints a clean 2K base color texture onto an uploaded 3D model from a reference image or up to four views.",
+  "url": "https://layer.ai/models/meshy-n1-retexture"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy Remesh",
+  "slug": "meshy-remesh",
+  "aka": "",
+  "desc": "Rebuilds a 3D model's topology as triangles or quads at a face count you choose.",
+  "url": "https://layer.ai/models/meshy-remesh"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy T2.5",
+  "slug": "meshy-t2.5",
+  "aka": "",
+  "desc": "Meshy T2.5. Text or single image to a clean multi-part triangle mesh, sharper than T2, with textures, PBR, and optional rigging.",
+  "url": "https://layer.ai/models/meshy-t2.5"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy Auto Split",
+  "slug": "meshy-auto-split",
+  "aka": "",
+  "desc": "Splits a 3D model into separately printable parts, automatically or along parts you name.",
+  "url": "https://layer.ai/models/meshy-auto-split"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy UV Unwrap",
+  "slug": "meshy-uv-unwrap",
+  "aka": "",
+  "desc": "Lays out new UV coordinates on a 3D model, ready for texturing.",
+  "url": "https://layer.ai/models/meshy-uv-unwrap"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy V6 Lite Retexture",
+  "slug": "meshy-v6-lite-retexture",
+  "aka": "",
+  "desc": "Retextures an uploaded 3D model from a text style or a reference image, with optional PBR maps.",
+  "url": "https://layer.ai/models/meshy-v6-lite-retexture"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy V6 Retexture",
+  "slug": "meshy-v6-retexture",
+  "aka": "",
+  "desc": "Retextures an uploaded 3D model with Meshy 6 from a text style or a reference image.",
+  "url": "https://layer.ai/models/meshy-v6-retexture"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy V7 Retexture",
+  "slug": "meshy-v7-retexture",
+  "aka": "",
+  "desc": "Retextures an uploaded 3D model with Meshy 7 from a text style, a reference image or up to four views.",
+  "url": "https://layer.ai/models/meshy-v7-retexture"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo Smart Retopology v3",
+  "slug": "tripo3d-retopology-v3",
+  "aka": "",
+  "desc": "Tripo's retopology: rebuilds a high-poly mesh as clean low-poly topology at a target face count, unwraps fresh UVs and bakes the original textures onto the result.",
+  "url": "https://layer.ai/models/tripo3d-retopology-v3"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo Smart UV",
+  "slug": "tripo3d-smart-uv",
+  "aka": "",
+  "desc": "Re-unwraps a mesh's UVs with AI-placed seams and packed islands, then remaps its existing textures, rig and animation onto the new layout. Geometry is kept as-is.",
+  "url": "https://layer.ai/models/tripo3d-smart-uv"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo P2",
+  "slug": "tripo3d-p2",
+  "aka": "",
+  "desc": "Tripo P2. Text or a single image to a textured 3D mesh with PBR, quad topology, and a 48 to 50,000 face budget.",
+  "url": "https://layer.ai/models/tripo3d-p2"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy V7.1",
+  "slug": "meshy-v7.1",
+  "aka": "",
+  "desc": "Meshy V7.1. Text, image, and multi-image to 3D with PBR, quad mesh, and optional rigging.",
+  "url": "https://layer.ai/models/meshy-v7.1"
+ },
+ {
+  "modality": "3d",
+  "name": "Hunyuan 3D UV Unwrap",
+  "slug": "tencent-hunyuan3d-uv-unwrap",
+  "aka": "",
+  "desc": "Rebuilds an existing mesh's UV layout so it is ready to texture. Geometry is kept as-is and the result is untextured.",
+  "url": "https://layer.ai/models/tencent-hunyuan3d-uv-unwrap"
+ },
+ {
+  "modality": "3d",
+  "name": "Hi3D v3.0",
+  "slug": "hitem3d-hi3d-v3",
+  "aka": "",
+  "desc": "Hi3D v3.0 image-to-3D at 2048³ with PBR materials and face counts up to 5M.",
+  "url": "https://layer.ai/models/hitem3d-hi3d-v3"
+ },
+ {
+  "modality": "3d",
+  "name": "Uthana Animate",
+  "slug": "uthana-animate",
+  "aka": "",
+  "desc": "Retargets a Uthana motion — trained, or generated from a prompt or video — onto your character.",
+  "url": "https://layer.ai/models/uthana-animate"
+ },
+ {
+  "modality": "3d",
+  "name": "Uthana Auto-Rig Character",
+  "slug": "uthana-auto-rig-character",
+  "aka": "",
+  "desc": "Uthana's automatic character rigging model, preparing an uploaded mesh with a skeleton.",
+  "url": "https://layer.ai/models/uthana-auto-rig-character"
+ },
+ {
+  "modality": "3d",
+  "name": "Meshy T2",
+  "slug": "meshy-t2",
+  "aka": "",
+  "desc": "Meshy T2. Text or single image to a compact, cleanly built multi-part mesh with textures, PBR, and optional rigging.",
+  "url": "https://layer.ai/models/meshy-t2"
+ },
+ {
+  "modality": "3d",
+  "name": "Rodin Bang",
+  "slug": "hyper3d-bang",
+  "aka": "",
+  "desc": "Segments a 3D mesh into parts with Hyper3D Bang!",
+  "url": "https://layer.ai/models/hyper3d-bang"
+ },
+ {
+  "modality": "3d",
+  "name": "Rodin Gen-2",
+  "slug": "hyper3d-rodin-gen-2",
+  "aka": "",
+  "desc": "Hyper3D Rodin Gen-2 delivers sharper geometry and cleaner textures from a single image or prompt.",
+  "url": "https://layer.ai/models/hyper3d-rodin-gen-2"
+ },
+ {
+  "modality": "3d",
+  "name": "Rodin Gen-2.5",
+  "slug": "hyper3d-rodin-gen-2-5",
+  "aka": "",
+  "desc": "Hyper3D Rodin Gen-2.5 pushes structural detail and surface quality further, with selectable quality.",
+  "url": "https://layer.ai/models/hyper3d-rodin-gen-2-5"
+ },
+ {
+  "modality": "3d",
+  "name": "Hi3D",
+  "slug": "hitem3d-hi3d",
+  "aka": "",
+  "desc": "Hi3D image-to-3D with multi-view support, PBR materials, and configurable face counts.",
+  "url": "https://layer.ai/models/hitem3d-hi3d"
+ },
+ {
+  "modality": "3d",
+  "name": "Hi3D Texture",
+  "slug": "hitem3d-hi3d-texture",
+  "aka": "",
+  "desc": "Textures an existing Hi3D-compatible geometry mesh from a reference image.",
+  "url": "https://layer.ai/models/hitem3d-hi3d-texture"
+ },
+ {
+  "modality": "3d",
+  "name": "Hunyuan 3D v3.1 Fast",
+  "slug": "tencent-hunyuan3d-v3-1-fast",
+  "aka": "",
+  "desc": "Fast Hunyuan 3D model for rapid 3D generation with PBR material support.",
+  "url": "https://layer.ai/models/tencent-hunyuan3d-v3-1-fast"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo P1",
+  "slug": "tripo3d-p1",
+  "aka": "",
+  "desc": "Game-ready Tripo model: a single image to clean low-poly 3D with PBR textures.",
+  "url": "https://layer.ai/models/tripo3d-p1"
+ },
+ {
+  "modality": "3d",
+  "name": "Hunyuan 3D 3.0",
+  "slug": "tencent-hunyuan3d-3-0",
+  "aka": "",
+  "desc": "Professional-grade 3D model optimized for high-quality, detailed assets with advanced features.",
+  "url": "https://layer.ai/models/tencent-hunyuan3d-3-0"
+ },
+ {
+  "modality": "3d",
+  "name": "Trellis 2",
+  "slug": "microsoft-trellis-2",
+  "aka": "TRELLIS.2-4B",
+  "desc": "Open-source, high-quality 3D model from Microsoft, leveraging a novel field-free sparse voxel structure.",
+  "url": "https://layer.ai/models/microsoft-trellis-2"
+ },
+ {
+  "modality": "3d",
+  "name": "Bytedance Seed 3D",
+  "slug": "bytedance-seed3d",
+  "aka": "",
+  "desc": "Powerful 3D model focusing on high-quality objects from a single image. Adept at geometry & texture.",
+  "url": "https://layer.ai/models/bytedance-seed3d"
+ },
+ {
+  "modality": "3d",
+  "name": "SAM 3D Align 1.0",
+  "slug": "meta-sam-3-3d-align",
+  "aka": "",
+  "desc": "Meta SAM 3D Align places body and object meshes into a spatially coherent scene from one image.",
+  "url": "https://layer.ai/models/meta-sam-3-3d-align"
+ },
+ {
+  "modality": "3d",
+  "name": "SAM 3D Body 1.0",
+  "slug": "meta-sam-3-3d-body",
+  "aka": "",
+  "desc": "Meta SAM 3D Body reconstructs accurate human body shape and pose from a single image.",
+  "url": "https://layer.ai/models/meta-sam-3-3d-body"
+ },
+ {
+  "modality": "3d",
+  "name": "SAM 3D Objects 1.0",
+  "slug": "meta-sam-3-3d-objects",
+  "aka": "",
+  "desc": "Meta SAM 3D Objects reconstructs textured 3D geometry from a single real-world image.",
+  "url": "https://layer.ai/models/meta-sam-3-3d-objects"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo Retexture",
+  "slug": "tripo3d-retexture",
+  "aka": "",
+  "desc": "Retextures an existing mesh from a text prompt or reference image, keeping geometry intact.",
+  "url": "https://layer.ai/models/tripo3d-retexture"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo Rig",
+  "slug": "tripo3d-rig",
+  "aka": "",
+  "desc": "Auto-rigs a 3D mesh, returning a rigged GLB. Humanoid meshes come back with a Mixamo-named skeleton for direct use in game engines; other body plans use Tripo's own naming, which Mixamo cannot describe.",
+  "url": "https://layer.ai/models/tripo3d-rig"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo Segment",
+  "slug": "tripo3d-segment",
+  "aka": "",
+  "desc": "Segments a 3D mesh into parts, returning a part-grouped model for further editing.",
+  "url": "https://layer.ai/models/tripo3d-segment"
+ },
+ {
+  "modality": "3d",
+  "name": "Hunyuan 3D v2 Mini",
+  "slug": "tencent-hunyuan3d-v2-mini",
+  "aka": "Hunyuan3D-2mini",
+  "desc": "Lightweight, efficient 3D version optimized for less powerful hardware. Delivers good quality assets.",
+  "url": "https://layer.ai/models/tencent-hunyuan3d-v2-mini"
+ },
+ {
+  "modality": "3d",
+  "name": "Tripo v2.5",
+  "slug": "tripo3d-v2-5",
+  "aka": "",
+  "desc": "Incremental 3D update. Refined performance, improved mesh topology, and texture fidelity.",
+  "url": "https://layer.ai/models/tripo3d-v2-5"
+ },
+ {
+  "modality": "3d",
+  "name": "Hunyuan 3D v2",
+  "slug": "tencent-hunyuan3d-v2",
+  "aka": "Hunyuan3D 2.0",
+  "desc": "Powerful, open-source 3D model producing high-res, textured 3D objects from text or image inputs.",
+  "url": "https://layer.ai/models/tencent-hunyuan3d-v2"
+ },
+ {
+  "modality": "3d",
+  "name": "Trellis",
+  "slug": "microsoft-trellis",
+  "aka": "",
+  "desc": "Open-source 3D model creating high-quality objects with realistic materials and geometry from text.",
+  "url": "https://layer.ai/models/microsoft-trellis"
+ },
+ {
+  "modality": "audio",
+  "name": "Qwen Audio 3.1 TTS Plus",
+  "slug": "qwen-audio-3.1-tts-plus",
+  "aka": "",
+  "desc": "Alibaba's high-fidelity Qwen speech model, directed in plain language for emotion, pace and role.",
+  "url": "https://layer.ai/models/qwen-audio-3.1-tts-plus"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs TTS V4 Turbo",
+  "slug": "elevenlabs-tts-v4-turbo",
+  "aka": "Eleven v4 Turbo",
+  "desc": "Lower-latency Eleven v4 Turbo speech with audio tags, stability, and similarity control.",
+  "url": "https://layer.ai/models/elevenlabs-tts-v4-turbo"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs TTS V4",
+  "slug": "elevenlabs-tts-v4",
+  "aka": "Eleven v4",
+  "desc": "ElevenLabs' expressive v4 speech model with audio tags, stability, and similarity control.",
+  "url": "https://layer.ai/models/elevenlabs-tts-v4"
+ },
+ {
+  "modality": "audio",
+  "name": "Gemini 3.8 Flash TTS",
+  "slug": "gemini-3.8-flash-tts",
+  "aka": "",
+  "desc": "Google's expressive text-to-speech model with style direction and inline vocal events.",
+  "url": "https://layer.ai/models/gemini-3.8-flash-tts"
+ },
+ {
+  "modality": "audio",
+  "name": "Gemini 3.8 Flash Lite TTS",
+  "slug": "gemini-3.8-flash-lite-tts",
+  "aka": "",
+  "desc": "The lighter, lower-cost tier of Google's Gemini 3.8 text-to-speech model.",
+  "url": "https://layer.ai/models/gemini-3.8-flash-lite-tts"
+ },
+ {
+  "modality": "audio",
+  "name": "Qwen 3 TTS",
+  "slug": "qwen-3-tts",
+  "aka": "",
+  "desc": "Multilingual TTS with zero-shot voice cloning and prompt-based voice design.",
+  "url": "https://layer.ai/models/qwen-3-tts"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs TTS V3",
+  "slug": "elevenlabs-tts-v3",
+  "aka": "Eleven v3",
+  "desc": "ElevenLabs' most expressive TTS model with inline audio tags for emotion and delivery.",
+  "url": "https://layer.ai/models/elevenlabs-tts-v3"
+ },
+ {
+  "modality": "audio",
+  "name": "xAI TTS V1",
+  "slug": "xai-tts-v1",
+  "aka": "",
+  "desc": "xAI's text-to-speech model with speech tags for expressive delivery in 20+ languages.",
+  "url": "https://layer.ai/models/xai-tts-v1"
+ },
+ {
+  "modality": "audio",
+  "name": "Mureka 9.5 Instrumental",
+  "slug": "mureka-9-5-instrumental",
+  "aka": "",
+  "desc": "Vocal-free music from a text description.",
+  "url": "https://layer.ai/models/mureka-9-5-instrumental"
+ },
+ {
+  "modality": "audio",
+  "name": "Mureka 9.5 Song",
+  "slug": "mureka-9-5-song",
+  "aka": "",
+  "desc": "Complete songs with vocals from a description or supplied lyrics.",
+  "url": "https://layer.ai/models/mureka-9-5-song"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs Multilingual V2",
+  "slug": "elevenlabs-multilingual-v2",
+  "aka": "",
+  "desc": "Multilingual text-to-speech with natural voice selection and stability controls.",
+  "url": "https://layer.ai/models/elevenlabs-multilingual-v2"
+ },
+ {
+  "modality": "audio",
+  "name": "Lyria 3 Pro",
+  "slug": "lyria-3-pro",
+  "aka": "",
+  "desc": "Premium tier of Google's Lyria 3 with highest fidelity and compositional complexity.",
+  "url": "https://layer.ai/models/lyria-3-pro"
+ },
+ {
+  "modality": "audio",
+  "name": "Lyria 3.5",
+  "slug": "lyria-3-5",
+  "aka": "",
+  "desc": "Google DeepMind's music model, writing full-length songs with vocals from one prompt.",
+  "url": "https://layer.ai/models/lyria-3-5"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs Music",
+  "slug": "elevenlabs-music",
+  "aka": "",
+  "desc": "Premium AI music generation from ElevenLabs with composition planning and section control.",
+  "url": "https://layer.ai/models/elevenlabs-music"
+ },
+ {
+  "modality": "audio",
+  "name": "Minimax Music V2.5",
+  "slug": "minimax-music-v25",
+  "aka": "",
+  "desc": "Updated MiniMax music model with improved vocal quality and arrangement control.",
+  "url": "https://layer.ai/models/minimax-music-v25"
+ },
+ {
+  "modality": "audio",
+  "name": "MiniMax Music 3",
+  "slug": "minimax-music-3",
+  "aka": "",
+  "desc": "High-performance MiniMax music model for complete songs up to five minutes with structure tags and seed control.",
+  "url": "https://layer.ai/models/minimax-music-3"
+ },
+ {
+  "modality": "audio",
+  "name": "Minimax Music V2.6",
+  "slug": "minimax-music-v26",
+  "aka": "",
+  "desc": "MiniMax music model with native audio-visual generation capabilities.",
+  "url": "https://layer.ai/models/minimax-music-v26"
+ },
+ {
+  "modality": "audio",
+  "name": "Stable Audio 3 Medium",
+  "slug": "stable-audio-3-medium",
+  "aka": "",
+  "desc": "Full songs and long scores up to six minutes, with restyle, extend and inpaint.",
+  "url": "https://layer.ai/models/stable-audio-3-medium"
+ },
+ {
+  "modality": "audio",
+  "name": "Stable Audio 2.5",
+  "slug": "stable-audio-25",
+  "aka": "",
+  "desc": "Enterprise-grade audio generation with multi-part compositions and audio inpainting.",
+  "url": "https://layer.ai/models/stable-audio-25"
+ },
+ {
+  "modality": "audio",
+  "name": "Stable Audio 3 Small Music",
+  "slug": "stable-audio-3-small-music",
+  "aka": "",
+  "desc": "Fast, low-cost music up to two minutes, with restyle, extend and inpaint.",
+  "url": "https://layer.ai/models/stable-audio-3-small-music"
+ },
+ {
+  "modality": "audio",
+  "name": "Lyria 2",
+  "slug": "lyria-2",
+  "aka": "",
+  "desc": "Google DeepMind's high-fidelity 48 kHz music model with fine-grained creative control.",
+  "url": "https://layer.ai/models/lyria-2"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs Sound Effects",
+  "slug": "elevenlabs-sound-effects",
+  "aka": "",
+  "desc": "Generate custom sound effects from text descriptions with duration and prompt control.",
+  "url": "https://layer.ai/models/elevenlabs-sound-effects"
+ },
+ {
+  "modality": "audio",
+  "name": "Sonilo Music 1.1",
+  "slug": "sonilo-v1-1-text-to-music",
+  "aka": "",
+  "desc": "Licensed, commercial-use-safe music from a text prompt with exact duration control.",
+  "url": "https://layer.ai/models/sonilo-v1-1-text-to-music"
+ },
+ {
+  "modality": "audio",
+  "name": "Sonilo Sound Effects 1.1",
+  "slug": "sonilo-v1-1-text-to-sound-effects",
+  "aka": "",
+  "desc": "High-quality, commercial-use-safe sound effects from text with exact duration control.",
+  "url": "https://layer.ai/models/sonilo-v1-1-text-to-sound-effects"
+ },
+ {
+  "modality": "audio",
+  "name": "Qwen Audio 3.1 TTS Flash",
+  "slug": "qwen-audio-3.1-tts-flash",
+  "aka": "",
+  "desc": "The faster, lower-cost tier of Qwen Audio 3.1 TTS, with plain-language direction for delivery.",
+  "url": "https://layer.ai/models/qwen-audio-3.1-tts-flash"
+ },
+ {
+  "modality": "audio",
+  "name": "Seed Audio 1.5 Stem Separation",
+  "slug": "seed-audio-1-5-stem-separation",
+  "aka": "",
+  "desc": "Split a mix into vocal, sound effect and music tracks.",
+  "url": "https://layer.ai/models/seed-audio-1-5-stem-separation"
+ },
+ {
+  "modality": "audio",
+  "name": "Seed Audio 1.5",
+  "slug": "seed-audio-1-5",
+  "aka": "",
+  "desc": "ByteDance audio from a prompt: performed lines with music and sound effects.",
+  "url": "https://layer.ai/models/seed-audio-1-5"
+ },
+ {
+  "modality": "audio",
+  "name": "Seed Audio 1.5 Video Dubbing",
+  "slug": "seed-audio-1-5-video-dubbing",
+  "aka": "",
+  "desc": "Voice a clip's lines in time with its picture, returned as an audio track.",
+  "url": "https://layer.ai/models/seed-audio-1-5-video-dubbing"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs Sound Effects v3",
+  "slug": "elevenlabs-sound-effects-v3",
+  "aka": "",
+  "desc": "Layered sound effects from one text prompt, up to 30 seconds, with loop and prompt control.",
+  "url": "https://layer.ai/models/elevenlabs-sound-effects-v3"
+ },
+ {
+  "modality": "audio",
+  "name": "HeyGen Voice Turbo",
+  "slug": "heygen-voice-turbo",
+  "aka": "",
+  "desc": "The faster, lower-cost tier of HeyGen Voice, with the same 39 languages and voice cloning.",
+  "url": "https://layer.ai/models/heygen-voice-turbo"
+ },
+ {
+  "modality": "audio",
+  "name": "HeyGen Voice",
+  "slug": "heygen-voice",
+  "aka": "",
+  "desc": "HeyGen's natural speech model in 39 languages, with instant voice cloning from one clip.",
+  "url": "https://layer.ai/models/heygen-voice"
+ },
+ {
+  "modality": "audio",
+  "name": "Mirelo SFX 2.0 Video to Audio",
+  "slug": "mirelo-sfx-2-video-to-audio",
+  "aka": "",
+  "desc": "Synchronized sound-effect stems timed to an input video.",
+  "url": "https://layer.ai/models/mirelo-sfx-2-video-to-audio"
+ },
+ {
+  "modality": "audio",
+  "name": "Mirelo SFX 2.0",
+  "slug": "mirelo-sfx-2",
+  "aka": "",
+  "desc": "Text-to-sound-effects with duration, negative prompt, and format control.",
+  "url": "https://layer.ai/models/mirelo-sfx-2"
+ },
+ {
+  "modality": "audio",
+  "name": "Mureka Podcast 1.0",
+  "slug": "mureka-podcast",
+  "aka": "",
+  "desc": "Spoken audio from a script, split across built-in voices.",
+  "url": "https://layer.ai/models/mureka-podcast"
+ },
+ {
+  "modality": "audio",
+  "name": "Stable Audio 3 Small SFX",
+  "slug": "stable-audio-3-small-sfx",
+  "aka": "",
+  "desc": "Fast sound effects with restyle, extend and inpaint.",
+  "url": "https://layer.ai/models/stable-audio-3-small-sfx"
+ },
+ {
+  "modality": "audio",
+  "name": "VEED Clean Audio 1.0",
+  "slug": "veed-clean-audio",
+  "aka": "",
+  "desc": "Remove background noise from speech while keeping quiet and distant words intact.",
+  "url": "https://layer.ai/models/veed-clean-audio"
+ },
+ {
+  "modality": "audio",
+  "name": "Sonilo Video to Music 1.1",
+  "slug": "sonilo-v1-1-video-to-music",
+  "aka": "",
+  "desc": "Frame-synced, licensed music scored from video pacing, mood, and timing.",
+  "url": "https://layer.ai/models/sonilo-v1-1-video-to-music"
+ },
+ {
+  "modality": "audio",
+  "name": "Sonilo Video to Sound Effects 1.1",
+  "slug": "sonilo-v1-1-video-to-sound-effects",
+  "aka": "",
+  "desc": "Synchronized, royalty-free sound effects timed to actions visible in a video.",
+  "url": "https://layer.ai/models/sonilo-v1-1-video-to-sound-effects"
+ },
+ {
+  "modality": "audio",
+  "name": "Seed Audio 1.0",
+  "slug": "seed-audio-1",
+  "aka": "",
+  "desc": "Bytedance Seed Audio TTS with preset voices and zero-shot voice cloning.",
+  "url": "https://layer.ai/models/seed-audio-1"
+ },
+ {
+  "modality": "audio",
+  "name": "Stable Audio",
+  "slug": "stable-audio",
+  "aka": "",
+  "desc": "Open-source text-to-audio model for sound effects, field recordings, and instrument samples.",
+  "url": "https://layer.ai/models/stable-audio"
+ },
+ {
+  "modality": "audio",
+  "name": "CassetteAI Sound Effects",
+  "slug": "cassetteai-sfx",
+  "aka": "",
+  "desc": "Real-time sound effects generation in under 1 second, up to 30 seconds long.",
+  "url": "https://layer.ai/models/cassetteai-sfx"
+ },
+ {
+  "modality": "audio",
+  "name": "SAM Audio Separate",
+  "slug": "sam-audio-separate",
+  "aka": "",
+  "desc": "Foundation model for audio source separation using text, visual, or temporal prompts.",
+  "url": "https://layer.ai/models/sam-audio-separate"
+ },
+ {
+  "modality": "audio",
+  "name": "Inworld TTS 1.5 Max",
+  "slug": "inworld-tts-1.5-max",
+  "aka": "",
+  "desc": "Inworld's premium TTS model optimized for expressive game character voices.",
+  "url": "https://layer.ai/models/inworld-tts-1.5-max"
+ },
+ {
+  "modality": "audio",
+  "name": "Lyria 3",
+  "slug": "lyria-3",
+  "aka": "",
+  "desc": "Google DeepMind's music model with enhanced composition and vocal quality.",
+  "url": "https://layer.ai/models/lyria-3"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs Voice Changer",
+  "slug": "elevenlabs-voice-changer",
+  "aka": "",
+  "desc": "Transform the voice in an audio recording to a different target voice.",
+  "url": "https://layer.ai/models/elevenlabs-voice-changer"
+ },
+ {
+  "modality": "audio",
+  "name": "CassetteAI Music",
+  "slug": "cassetteai-music",
+  "aka": "",
+  "desc": "Ultra-fast music generation producing 3-minute tracks in under 10 seconds at 44.1 kHz.",
+  "url": "https://layer.ai/models/cassetteai-music"
+ },
+ {
+  "modality": "audio",
+  "name": "DeepFilterNet3",
+  "slug": "deepfilternet3",
+  "aka": "",
+  "desc": "Real-time speech enhancement and noise suppression at 48 kHz full-band audio.",
+  "url": "https://layer.ai/models/deepfilternet3"
+ },
+ {
+  "modality": "audio",
+  "name": "Kling Video to Audio",
+  "slug": "kling-video-to-audio",
+  "aka": "",
+  "desc": "Generate synchronized sound effects, dialogue, and ambient audio from video content.",
+  "url": "https://layer.ai/models/kling-video-to-audio"
+ },
+ {
+  "modality": "audio",
+  "name": "ElevenLabs Audio Isolation",
+  "slug": "elevenlabs-audio-isolation",
+  "aka": "",
+  "desc": "Isolate clean voice from noisy recordings by removing background noise and music.",
+  "url": "https://layer.ai/models/elevenlabs-audio-isolation"
+ },
+ {
+  "modality": "audio",
+  "name": "ACE-Step",
+  "slug": "ace-step",
+  "aka": "",
+  "desc": "Fast open-source music generation with lyrics alignment, remixing, and audio editing.",
+  "url": "https://layer.ai/models/ace-step"
+ },
+ {
+  "modality": "audio",
+  "name": "Gemini TTS",
+  "slug": "gemini-tts",
+  "aka": "",
+  "desc": "Google's text-to-speech model with multi-speaker support and natural expressiveness.",
+  "url": "https://layer.ai/models/gemini-tts"
+ }
+]
