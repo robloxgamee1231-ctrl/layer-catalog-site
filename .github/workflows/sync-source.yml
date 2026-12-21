@@ -1,0 +1,46 @@
+name: Sync site files and data
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/sync-source.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download built files from Cloudflare Pages
+        run: |
+          set -euo pipefail
+          mkdir -p src source-data
+          base="https://layer-catalog.pages.dev"
+          curl -fsSL "$base/" -o src/index.html
+          curl -fsSL "$base/styles.css" -o src/styles.css
+          curl -fsSL "$base/app.js" -o src/app.js
+          curl -fsSL "$base/favicon.svg" -o src/favicon.svg
+          for f in models.json endpoints.json mcp-tools.json meta.json; do
+            curl -fsSL "$base/data/$f" -o "source-data/$f"
+          done
+          ls -lh src source-data
+
+      - name: Commit site files and data
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src source-data
+          if git diff --cached --quiet; then
+            echo "Site files and data are already up to date."
+          else
+            git commit -m "Add Layer Catalog site files and data"
+            git push origin HEAD:main
+          fi
