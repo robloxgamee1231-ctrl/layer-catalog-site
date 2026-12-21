@@ -1,0 +1,11 @@
+{
+  "name": "layer-catalog-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static catalog of Layer models, REST API operations and MCP tools",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
+  }
+}
